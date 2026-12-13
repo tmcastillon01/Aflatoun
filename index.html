@@ -1,0 +1,1214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Timothy Earl Mateo Castillon – Systems, Knowledge Management &amp; Procurement Officer (Consultancy), Aflatoun International</title>
+  <meta name="description" content="Knowledge and information management professional with 5+ years across the UN system (WMO, UNHCR), government programmes and international development clients. Applying for the Systems, Knowledge Management &amp; Procurement Officer consultancy at Aflatoun International." />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    /* ─── TOKENS ─────────────────────────────────────────────── */
+    :root {
+      --ink:     #0b1420;
+      --fog:     #f4f2ee;
+      --white:   #ffffff;
+      --sage:    #002147;       /* primary accent — Oxford blue */
+      --sage-lt: #e9edf3;
+      --gold:    #ab7d2c;       /* secondary accent — warm brass */
+      --gold-lt: #f3ead8;
+      --muted:   #656b76;
+      --muted-lt: rgba(255,255,255,0.68);  /* muted text sitting directly on the blue canvas */
+      --bg-alt:  #001a38;        /* subtle alternate tint for zebra rhythm on the blue canvas */
+      --border:  #e1ddd4;
+      --radius:  8px;
+      --nav-h:   64px;
+    }
+
+    /* ─── RESET ──────────────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+    body { background: var(--fog); color: var(--ink); font-family: 'Inter', sans-serif; line-height: 1.65; }
+    img  { display: block; max-width: 100%; }
+    a    { color: inherit; text-decoration: none; }
+
+    /* ─── NAV ────────────────────────────────────────────────── */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      height: var(--nav-h);
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 5vw;
+      background: rgba(255,255,255,0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-logo {
+      display: inline-flex; align-items: center; gap: 0.75rem;
+      font-family: 'Space Mono', monospace;
+      font-size: 0.8rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--sage);
+    }
+    .nav-links { display: flex; gap: clamp(0.9rem, 1.4vw, 1.7rem); list-style: none; margin: 0 auto; padding: 0 1.5rem; }
+    .nav-mark {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 34px; height: 34px; flex-shrink: 0;
+      background: var(--sage); color: var(--white);
+      border-radius: 9px;
+      box-shadow: 0 3px 0 var(--gold);   /* brass base */
+      font-family: 'DM Serif Display', Georgia, serif;
+      font-size: 1.15rem; font-weight: 700; letter-spacing: 0; line-height: 1;
+      margin-bottom: 3px;
+    }
+    .nav-logo, .nav-cta, .nav-links a { white-space: nowrap; }
+    .nav-logo { flex-shrink: 0; }
+    .nav-cta { flex-shrink: 0; }
+    @media (min-width: 1181px) { .nav-links .nav-extra { display: none; } }
+    .nav-links a {
+      font-size: 0.76rem; letter-spacing: 0.05em; text-transform: uppercase;
+      color: var(--muted); transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--sage); }
+    .nav-cta {
+      font-size: 0.76rem; letter-spacing: 0.05em; text-transform: uppercase;
+      padding: 0.45rem 1.1rem;
+      border: 1px solid var(--sage); border-radius: var(--radius);
+      color: var(--sage); transition: background 0.2s, color 0.2s;
+    }
+    .nav-cta:hover { background: var(--sage); color: var(--white); }
+    .nav-toggle {
+      display: none; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; padding: 0.4rem;
+    }
+    .nav-toggle span { width: 22px; height: 2px; background: var(--sage); transition: transform 0.25s, opacity 0.25s; }
+    .nav-toggle.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .nav-toggle.open span:nth-child(2) { opacity: 0; }
+    .nav-toggle.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    /* ─── SCROLL REVEAL ──────────────────────────────────────── */
+    .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.7s ease, transform 0.7s ease; }
+    .reveal.in-view { opacity: 1; transform: translateY(0); }
+
+    /* ─── HERO ───────────────────────────────────────────────── */
+    #home {
+      min-height: 100vh;
+      padding: calc(var(--nav-h) + 5rem) 5vw 5rem;
+      display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center;
+      background: var(--sage);
+    }
+    .hero-eyebrow {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase;
+      color: var(--gold); margin-bottom: 1rem;
+    }
+    .hero-text { min-width: 0; }
+    .hero-notice {
+      display: flex; align-items: center; gap: 0.6rem;
+      max-width: 100%;
+      margin-top: 1.6rem;
+      padding: 0.5rem 0.8rem;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 8px;
+      color: rgba(255, 255, 255, 0.62);
+      font-size: 0.78rem; line-height: 1.45;
+      transition: background 0.2s, border-color 0.2s, color 0.2s;
+    }
+    .hero-notice:hover { background: rgba(255, 255, 255, 0.07); border-color: rgba(165, 126, 58, 0.5); color: rgba(255, 255, 255, 0.85); }
+    .hero-notice-icon, .hero-notice-arrow { color: var(--gold); opacity: 0.8; flex-shrink: 0; }
+    .hero-notice-arrow { margin-left: auto; }
+    .hero-name {
+      font-family: 'DM Serif Display', serif;
+      font-size: clamp(1.2rem, 2.4vw, 2.4rem);
+      line-height: 1.12; color: var(--white);
+      margin-bottom: 1.4rem;
+    }
+    .hero-name em { font-style: italic; color: var(--gold); }
+    .hero-name .ln { display: block; white-space: normal; }
+    @media (max-width: 900px) {
+      .hero-name { font-size: clamp(1rem, 5vw, 2.4rem); }
+    }
+    .hero-lead {
+      font-size: 1.05rem; color: rgba(255,255,255,0.78); max-width: 48ch;
+      margin-bottom: 2.2rem; line-height: 1.75;
+    }
+    .hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
+    .btn-primary {
+      padding: 0.75rem 1.6rem;
+      background: var(--gold); color: var(--white);
+      border-radius: var(--radius); font-size: 0.88rem;
+      letter-spacing: 0.04em; transition: opacity 0.2s;
+    }
+    .btn-primary:hover { opacity: 0.85; }
+    .btn-outline {
+      padding: 0.75rem 1.6rem;
+      border: 1px solid rgba(255,255,255,0.55); color: var(--white);
+      border-radius: var(--radius); font-size: 0.88rem;
+      letter-spacing: 0.04em; transition: background 0.2s, color 0.2s, border-color 0.2s;
+    }
+    .btn-outline:hover { background: var(--white); color: var(--sage); border-color: var(--white); }
+
+    /* avatar card */
+    .hero-card {
+      position: relative;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2.5rem 2rem;
+      text-align: center;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.18);
+    }
+    .hero-avatar {
+      width: 168px; height: 168px; border-radius: 50%;
+      background: var(--sage-lt);
+      display: flex; align-items: center; justify-content: center;
+      margin: 0 auto 1.4rem;
+      font-family: 'DM Serif Display', serif;
+      font-size: 2.8rem; color: var(--sage);
+      border: 3px solid var(--sage);
+      overflow: hidden;
+    }
+    .hero-avatar img {
+      width: 100%; height: 100%; object-fit: cover;
+    }
+    .hero-card-name {
+      font-family: 'DM Serif Display', serif;
+      font-size: 1.3rem; margin-bottom: 0.3rem;
+    }
+    .hero-card-role {
+      font-size: 0.82rem; color: var(--muted);
+      letter-spacing: 0.04em; margin-bottom: 1.6rem;
+    }
+    .hero-stats {
+      display: grid; grid-template-columns: repeat(3,1fr);
+      border-top: 1px solid var(--border); padding-top: 1.4rem; gap: 0.5rem;
+    }
+    .stat-num {
+      font-family: 'Space Mono', monospace;
+      font-size: 1.5rem; color: var(--sage); font-weight: 700;
+    }
+    .stat-lbl { font-size: 0.72rem; color: var(--muted); line-height: 1.3; }
+    .badge-row {
+      display: flex; flex-wrap: wrap; gap: 0.5rem;
+      justify-content: center; margin-bottom: 1.4rem;
+    }
+    .badge {
+      font-size: 0.72rem; padding: 0.28rem 0.7rem;
+      background: var(--sage-lt); color: var(--sage);
+      border-radius: 999px; letter-spacing: 0.03em;
+    }
+
+    /* ─── SECTION WRAPPER ────────────────────────────────────── */
+    section { padding: 6rem 5vw; }
+    section:nth-child(even) { background: var(--sage-lt); }
+
+    .section-eyebrow {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase;
+      color: var(--sage); margin-bottom: 0.6rem;
+    }
+    .section-title {
+      font-family: 'DM Serif Display', serif;
+      font-size: clamp(1.8rem, 3vw, 2.6rem); margin-bottom: 0.8rem;
+      color: var(--ink);
+    }
+    .section-sub { color: var(--muted); font-size: 1rem; max-width: 55ch; margin-bottom: 3rem; }
+
+    /* ─── ABOUT ──────────────────────────────────────────────── */
+    .about-grid {
+      display: grid; grid-template-columns: 2fr 1fr; gap: 4rem; align-items: start;
+    }
+    .about-body p { color: var(--muted); margin-bottom: 1.2rem; }
+    .about-meta { display: flex; flex-direction: column; gap: 1.2rem; }
+    .meta-item { border-left: 3px solid var(--sage); padding-left: 1rem; }
+    .meta-label { font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--sage); }
+    .meta-value { font-size: 0.95rem; color: var(--ink); }
+
+    /* ─── SKILLS ─────────────────────────────────────────────── */
+    .skills-domains {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 3rem;
+    }
+    .domain-block .domain-p { font-size: 0.92rem; color: var(--muted); line-height: 1.75; margin-bottom: 0.9rem; }
+    .skill-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 1.6rem; }
+    .skill-tag {
+      font-size: 0.7rem; padding: 0.2rem 0.6rem;
+      background: var(--fog); border-radius: 4px; color: var(--muted);
+    }
+
+    /* ─── EXPERIENCE ─────────────────────────────────────────── */
+    .timeline { position: relative; padding-left: 2rem; }
+    .timeline::before {
+      content: ''; position: absolute; left: 0; top: 0; bottom: 0;
+      width: 2px; background: var(--border);
+    }
+    .tl-entry { position: relative; margin-bottom: 3rem; }
+    .tl-dot {
+      position: absolute; left: -2.45rem; top: 0.35rem;
+      width: 14px; height: 14px; border-radius: 50%;
+      background: var(--sage); border: 3px solid var(--fog);
+      box-shadow: 0 0 0 2px var(--sage);
+    }
+    .tl-period {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.72rem; letter-spacing: 0.08em; color: var(--gold);
+      margin-bottom: 0.3rem;
+    }
+    .tl-role { font-weight: 600; font-size: 1.05rem; margin-bottom: 0.15rem; color: var(--ink); }
+    .tl-org {
+      font-family: 'DM Serif Display', serif; font-size: 1rem;
+      color: var(--sage); margin-bottom: 0.3rem;
+    }
+    .tl-loc { font-size: 0.8rem; color: var(--muted); margin-bottom: 0.8rem; }
+    .tl-ul { list-style: none; padding: 0; }
+    .tl-ul li {
+      font-size: 0.9rem; color: var(--muted); padding: 0.3rem 0 0.3rem 1.2rem;
+      position: relative; line-height: 1.6;
+    }
+    .tl-ul li::before {
+      content: '→'; position: absolute; left: 0; color: var(--sage); font-size: 0.8rem;
+    }
+
+    /* ─── EDUCATION ──────────────────────────────────────────── */
+    .edu-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.5rem;
+    }
+    .edu-card {
+      background: var(--white); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 1.8rem;
+    }
+    .edu-year {
+      font-family: 'Space Mono', monospace; font-size: 0.72rem;
+      color: var(--gold); letter-spacing: 0.08em; margin-bottom: 0.5rem;
+    }
+    .edu-degree { font-weight: 600; font-size: 0.95rem; margin-bottom: 0.3rem; }
+    .edu-school {
+      font-family: 'DM Serif Display', serif; color: var(--sage);
+      font-size: 0.95rem; margin-bottom: 0.5rem;
+    }
+    .edu-note { font-size: 0.82rem; color: var(--muted); }
+
+    /* ─── CERTIFICATIONS ─────────────────────────────────────── */
+    .cert-subhead {
+      font-family: 'DM Serif Display', serif;
+      font-size: 1.2rem; margin: 2.4rem 0 1.2rem;
+      color: var(--ink);
+    }
+    .cert-subhead:first-of-type { margin-top: 0; }
+    .cert-badge-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1.5rem;
+      margin-bottom: 1rem;
+    }
+    .cert-badge-card {
+      background: var(--white); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 1.4rem; text-align: center;
+      transition: box-shadow 0.2s, border-color 0.2s;
+    }
+    .cert-badge-card:hover { box-shadow: 0 8px 30px rgba(0,33,71,0.10); border-color: var(--sage); }
+    .cert-badge-visual {
+      width: 100%; aspect-ratio: 3/3.6; border-radius: 8px;
+      background: linear-gradient(160deg, var(--ink) 0%, var(--sage) 140%);
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 0.6rem; margin-bottom: 1rem; position: relative; overflow: hidden;
+      border: 2px solid var(--gold);
+    }
+    .cert-badge-visual::before {
+      content: ''; position: absolute; width: 140%; height: 140%;
+      border: 1px solid rgba(200,150,62,0.35); border-radius: 50%;
+    }
+    .cert-badge-ring {
+      width: 62px; height: 62px; border-radius: 50%;
+      background: rgba(255,255,255,0.08);
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Space Mono', monospace; font-weight: 700;
+      font-size: 0.95rem; color: var(--white);
+      border: 2px solid rgba(255,255,255,0.25);
+      z-index: 1;
+    }
+    .cert-badge-provider {
+      font-family: 'Space Mono', monospace; font-size: 0.68rem;
+      color: var(--gold); letter-spacing: 0.06em; text-transform: uppercase;
+      z-index: 1;
+    }
+    .cert-badge-name {
+      font-weight: 600; font-size: 0.85rem; color: var(--white);
+      padding: 0 0.6rem; line-height: 1.3; z-index: 1;
+    }
+    .cert-badge-title { font-weight: 600; font-size: 0.92rem; margin-bottom: 0.3rem; }
+    .cert-badge-meta { font-size: 0.75rem; color: var(--muted); }
+    .cert-badge-id {
+      font-family: 'Space Mono', monospace; font-size: 0.65rem;
+      color: var(--muted); margin-top: 0.2rem; word-break: break-all;
+    }
+
+    .cert-list-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.2rem;
+    }
+    .cert-list-card {
+      background: var(--white); border: 1px solid var(--border);
+      border-left: 3px solid var(--sage);
+      border-radius: var(--radius); padding: 1.2rem 1.4rem;
+      transition: box-shadow 0.2s;
+    }
+    .cert-list-card:hover { box-shadow: 0 8px 30px rgba(0,33,71,0.08); }
+    .cert-list-title { font-weight: 600; font-size: 0.92rem; margin-bottom: 0.3rem; }
+    .cert-list-issuer { font-size: 0.8rem; color: var(--sage); margin-bottom: 0.2rem; }
+    .cert-list-date { font-size: 0.75rem; color: var(--muted); }
+    .cert-list-verify { font-size: 0.72rem; margin-top: 0.4rem; display: inline-block; text-decoration: underline; color: var(--muted); }
+    .cert-list-verify:hover { color: var(--sage); }
+
+    /* ─── RESUME DOWNLOAD BUTTON ─────────────────────────────── */
+    .btn-download {
+      padding: 0.75rem 1.6rem;
+      background: var(--gold); color: var(--white);
+      border-radius: var(--radius); font-size: 0.88rem;
+      letter-spacing: 0.04em; transition: opacity 0.2s;
+      display: inline-flex; align-items: center; gap: 0.5rem;
+    }
+    .btn-download:hover { opacity: 0.85; }
+
+    /* ─── PORTFOLIO & PUBLICATIONS ───────────────────────────── */
+    .portfolio-highlight {
+      margin: 0 0 3rem; padding: 1.8rem 0;
+      border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
+    }
+    .ph-lead {
+      font-family: 'DM Serif Display', serif; font-style: italic;
+      font-size: clamp(1.3rem, 2.4vw, 1.7rem); color: var(--ink);
+      line-height: 1.4; max-width: 42ch; margin-bottom: 0.8rem;
+    }
+    .ph-note { font-size: 0.9rem; color: var(--muted); max-width: 56ch; line-height: 1.7; }
+    .pub-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.2rem;
+      margin-bottom: 2.4rem;
+    }
+    .pub-card {
+      background: var(--white); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 1.4rem 1.5rem;
+    }
+    .pub-title { font-weight: 600; font-size: 0.92rem; margin-bottom: 0.4rem; line-height: 1.4; }
+    .pub-title a { text-decoration: underline; text-underline-offset: 2px; }
+    .pub-title a:hover { color: var(--sage); }
+    .pub-venue {
+      font-family: 'DM Serif Display', serif; font-style: italic;
+      color: var(--sage); font-size: 0.88rem; margin-bottom: 0.6rem;
+    }
+    .pub-scope { font-size: 0.82rem; color: var(--muted); line-height: 1.6; }
+
+    .fw-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.2rem;
+      margin-bottom: 2.4rem;
+    }
+    .fw-card {
+      background: var(--white); border: 1px solid var(--border);
+      border-left: 3px solid var(--gold);
+      border-radius: var(--radius); padding: 1.4rem 1.5rem;
+    }
+    .fw-title { font-weight: 600; font-size: 0.92rem; margin-bottom: 0.2rem; }
+    .fw-title a { text-decoration: underline; text-underline-offset: 2px; }
+    .fw-title a:hover { color: var(--sage); }
+    .fw-org { font-size: 0.78rem; color: var(--sage); margin-bottom: 0.6rem; }
+    .fw-impact { font-size: 0.82rem; color: var(--muted); line-height: 1.6; margin-bottom: 0.7rem; }
+
+    .kp-list { display: flex; flex-direction: column; gap: 1rem; }
+    .kp-item { border-left: 3px solid var(--sage); padding-left: 1rem; }
+    .kp-title { font-weight: 600; font-size: 0.88rem; color: var(--ink); }
+    .kp-note { font-size: 0.82rem; color: var(--muted); }
+
+    /* ─── LANGUAGES ──────────────────────────────────────────── */
+    .lang-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem;
+    }
+    .lang-card {
+      background: var(--white); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 1.2rem 1.4rem;
+      display: flex; align-items: center; gap: 1rem;
+    }
+    .lang-flag { font-size: 1.8rem; }
+    .lang-name { font-weight: 600; font-size: 0.95rem; }
+    .lang-level { font-size: 0.78rem; color: var(--muted); }
+    .lang-bar {
+      height: 4px; background: var(--border); border-radius: 2px;
+      margin-top: 0.4rem; overflow: hidden;
+    }
+    .lang-fill { height: 100%; background: var(--sage); border-radius: 2px; }
+
+    /* ─── CONTACT ────────────────────────────────────────────── */
+    #contact { text-align: center; }
+    .contact-links { display: flex; justify-content: center; gap: 1.5rem; flex-wrap: wrap; margin-top: 2rem; }
+    .contact-chip {
+      display: flex; align-items: center; gap: 0.6rem;
+      padding: 0.7rem 1.4rem;
+      border: 1px solid var(--border); border-radius: var(--radius);
+      font-size: 0.88rem; color: var(--muted);
+      transition: border-color 0.2s, color 0.2s;
+    }
+    .contact-chip:hover { border-color: var(--sage); color: var(--sage); }
+
+    /* ─── FOOTER ─────────────────────────────────────────────── */
+    footer {
+      background: var(--sage); color: rgba(255,255,255,0.45);
+      text-align: center; padding: 2rem 5vw;
+      font-size: 0.8rem; letter-spacing: 0.04em;
+    }
+    footer span { color: var(--gold); }
+
+    /* ─── RESPONSIVE ─────────────────────────────────────────── */
+    @media (max-width: 900px) {
+      #home { grid-template-columns: 1fr; }
+      .hero-card { max-width: 400px; margin: 0 auto; }
+      .about-grid { grid-template-columns: 1fr; }
+      .skills-domains { grid-template-columns: 1fr; gap: 2rem; }
+    }
+    @media (max-width: 1180px) {
+      nav { justify-content: space-between; }
+      .nav-toggle { display: flex; }
+      .nav-links {
+        display: flex; flex-direction: column; gap: 0; position: fixed; margin: 0; padding: 0;
+        top: var(--nav-h); left: 0; right: 0; background: var(--white);
+        border-bottom: 1px solid var(--border);
+        max-height: 0; overflow: hidden; transition: max-height 0.3s ease;
+      }
+      .nav-links.open { max-height: 80vh; overflow-y: auto; }
+      .nav-links li { border-top: 1px solid var(--border); }
+      .nav-links a { display: block; padding: 1rem 5vw; }
+      .nav-cta { display: none; }
+    }
+
+    /* ─── CAMPAIGN CARDS ─────────────────────────────────────── */
+    .camp-list { display: flex; flex-direction: column; gap: 1.6rem; }
+    .camp {
+      display: grid; grid-template-columns: 320px 1fr;
+      background: var(--white); border: 1px solid var(--border);
+      border-radius: 12px; overflow: hidden;
+      box-shadow: 0 6px 24px rgba(0,33,71,0.06);
+    }
+    .camp-side { background: var(--sage); color: var(--white); padding: 2rem 1.8rem; }
+    .camp-num {
+      font-family: 'Space Mono', monospace; font-size: 2.4rem; font-weight: 700;
+      color: var(--gold); line-height: 1; margin-bottom: 0.9rem;
+    }
+    .camp-title { font-family: 'DM Serif Display', serif; font-size: 1.3rem; line-height: 1.25; margin-bottom: 0.9rem; }
+    .camp-title a { text-decoration: underline; text-underline-offset: 3px; }
+    .camp-role {
+      display: inline-block; font-size: 0.74rem; letter-spacing: 0.03em;
+      padding: 0.3rem 0.7rem; border-radius: 999px;
+      background: rgba(255,255,255,0.12); margin-bottom: 1.1rem;
+    }
+    .camp-obj { font-size: 0.85rem; line-height: 1.6; color: rgba(255,255,255,0.78); }
+    .camp-obj b { display: block; font-family: 'Space Mono', monospace; font-size: 0.66rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.3rem; font-weight: 400; }
+    .camp-main { padding: 1.8rem 2rem; display: flex; flex-direction: column; gap: 1.3rem; }
+    .camp-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 0.8rem; }
+    .camp-stat { background: var(--sage-lt); border-radius: var(--radius); padding: 0.9rem 1rem; }
+    .camp-stat-num { font-family: 'Space Mono', monospace; font-size: 1.45rem; font-weight: 700; color: var(--sage); line-height: 1.1; }
+    .camp-stat-lbl { font-size: 0.74rem; color: var(--muted); line-height: 1.35; margin-top: 0.3rem; }
+    .camp-row { display: grid; grid-template-columns: 88px 1fr; gap: 0.8rem; align-items: start; }
+    .camp-lbl { font-family: 'Space Mono', monospace; font-size: 0.66rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); padding-top: 0.25rem; }
+    .camp-text { font-size: 0.86rem; color: var(--ink); line-height: 1.55; }
+    .camp-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+    .camp-chip { font-size: 0.74rem; padding: 0.22rem 0.65rem; border: 1px solid var(--border); border-radius: 999px; color: var(--sage); background: var(--fog); }
+    .camp-ul { list-style: none; padding: 0; }
+    .camp-ul li { font-size: 0.85rem; color: var(--muted); padding: 0.15rem 0 0.15rem 1.1rem; position: relative; line-height: 1.5; }
+    .camp-ul li::before { content: '→'; position: absolute; left: 0; color: var(--sage); font-size: 0.78rem; }
+    .camp-note { font-size: 0.78rem; color: var(--muted); font-style: italic; }
+    @media (max-width: 900px) {
+      .camp { grid-template-columns: 1fr; }
+      .camp-main { padding: 1.4rem; }
+      .camp-row { grid-template-columns: 1fr; gap: 0.3rem; }
+    }
+
+    /* Role fit: 3 cards per row */
+    #rolefit .pub-grid { grid-template-columns: repeat(3, 1fr); }
+    @media (max-width: 900px) { #rolefit .pub-grid { grid-template-columns: 1fr; } }
+
+    /* ─── EDUCATION / CERT ADDITIONS ─────────────────────────── */
+    .title-rule::after { content: ''; display: block; width: 56px; height: 3px; background: var(--gold); margin-top: 1rem; border-radius: 2px; }
+    .cred-toggle {
+      display: inline-flex; align-items: center; gap: 0.6rem; margin: 1.8rem 0 0.6rem;
+      padding: 0.75rem 1.3rem; min-height: 44px;
+      background: transparent; color: var(--sage); border: 1px solid var(--sage); border-radius: var(--radius);
+      font-family: inherit; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: background 0.2s, color 0.2s;
+    }
+    .cred-toggle:hover { background: var(--sage); color: var(--white); }
+    .cred-more[hidden] { display: none; }
+    .cred-more { margin-top: 2rem; }
+
+    /* ─── MOBILE / TABLET HARDENING ──────────────────────────── */
+    html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+    html, body { max-width: 100%; overflow-x: clip; }
+    img, svg, video { max-width: 100%; height: auto; }
+    nav { padding-left: max(5vw, env(safe-area-inset-left)); padding-right: max(5vw, env(safe-area-inset-right)); }
+    footer { padding-bottom: calc(2rem + env(safe-area-inset-bottom)); }
+    .pub-grid, .fw-grid, .edu-grid, .cert-list-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); }
+    .cert-badge-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); }
+    .lang-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 180px), 1fr)); }
+    #rolefit .pub-grid { grid-template-columns: repeat(3, 1fr); }
+    .contact-chip, .meta-value, .camp-text, .tl-ul li, .edu-note, .pub-title { overflow-wrap: anywhere; }
+    .skill-tag, .camp-chip { max-width: 100%; white-space: normal; }
+    .nav-links a, .nav-toggle, .btn-primary, .btn-outline, .btn-download { min-height: 44px; }
+    .btn-primary, .btn-outline, .btn-download { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; }
+
+    @media (max-width: 1024px) {
+      #rolefit .pub-grid { grid-template-columns: repeat(2, 1fr); }
+      .camp { grid-template-columns: 1fr; }
+      .camp-side { padding: 1.8rem; }
+    }
+    @media (max-width: 900px) {
+      #home { padding-top: calc(var(--nav-h) + 2.5rem); padding-bottom: 3.5rem; gap: 2.2rem; min-height: auto; }
+      #rolefit .pub-grid { grid-template-columns: 1fr; }
+      .about-grid { gap: 2rem; }
+      .timeline { padding-left: 1.6rem; }
+    }
+    @media (max-width: 600px) {
+      section { padding: 3.6rem 5vw; }
+      .section-title { font-size: clamp(1.7rem, 7vw, 2.1rem); }
+      .section-sub { margin-bottom: 2rem; }
+      .hero-name { line-height: 1.18; }
+      .hero-actions { flex-direction: column; align-items: stretch; }
+      .hero-actions a { width: 100%; }
+      .hero-card { padding: 1.6rem 1.2rem; }
+      .hero-stats { gap: 0.4rem; }
+      .stat-num { font-size: 1.15rem; }
+      .stat-lbl { font-size: 0.66rem; }
+      .camp-stats { grid-template-columns: 1fr 1fr; }
+      .camp-side, .camp-main { padding: 1.4rem 1.2rem; }
+      .contact-links { flex-direction: column; align-items: stretch; }
+      .contact-chip { justify-content: center; text-align: center; }
+      .cred-toggle { width: 100%; justify-content: center; }
+      .tl-role { font-size: 1rem; }
+    }
+
+    /* ─── PROJECT FILTER CHIPS ───────────────────────────────── */
+    .filter-bar { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 0 0 1.8rem; }
+    .filter-chip {
+      font-family: inherit; font-size: 0.9rem; color: var(--sage); background: var(--white);
+      border: 1px solid var(--border); border-radius: 999px; padding: 0.55rem 1.1rem; min-height: 44px;
+      cursor: pointer; transition: background 0.2s, color 0.2s, border-color 0.2s;
+    }
+    .filter-chip:hover { border-color: var(--sage); }
+    .filter-chip.active { background: var(--sage); color: var(--white); border-color: var(--sage); }
+    .camp[hidden] { display: none; }
+
+    /* ─── Compact work + experience (ported from GCF layout) ─── */
+    .stat-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1px; background: var(--border);
+      border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; margin-bottom: 2.4rem; }
+    .stat-strip > div { background: var(--white); padding: 1.1rem 1.2rem; }
+    .stat-strip .n { font-family: 'DM Serif Display', serif; font-size: 1.9rem; color: var(--sage); line-height: 1.1; }
+    .stat-strip .l { font-size: 0.74rem; color: var(--muted); line-height: 1.35; margin-top: 0.25rem; }
+    .filters { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.6rem; }
+    .filters button { font: inherit; font-size: 0.8rem; padding: 0.4rem 0.95rem; border-radius: 999px; cursor: pointer;
+      border: 1px solid var(--border); background: var(--white); color: var(--muted); transition: all 0.2s; }
+    .filters button:hover { border-color: var(--sage); color: var(--sage); }
+    .filters button.on { background: var(--sage); border-color: var(--sage); color: var(--white); }
+    .work-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 1.3rem; }
+    .work-card { background: var(--white); border: 1px solid var(--border); border-top: 3px solid var(--gold);
+      border-radius: var(--radius); padding: 1.5rem 1.6rem; display: flex; flex-direction: column; gap: 0.7rem; }
+    .work-card[hidden] { display: none; }
+    .work-top { display: flex; justify-content: space-between; gap: 1rem; align-items: baseline; }
+    .work-tag { font-size: 0.68rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold); }
+    .work-when { font-size: 0.72rem; color: var(--muted); white-space: nowrap; }
+    .work-title { font-family: 'DM Serif Display', serif; font-size: 1.2rem; line-height: 1.25; color: var(--ink); }
+    .work-org { font-size: 0.8rem; color: var(--sage); font-weight: 600; margin-top: -0.4rem; }
+    .work-row { font-size: 0.82rem; color: var(--muted); line-height: 1.6; }
+    .work-row b { color: var(--ink); font-weight: 600; }
+    .work-card ul { list-style: none; }
+    .work-card li { font-size: 0.82rem; color: var(--muted); line-height: 1.55; padding: 0.15rem 0 0.15rem 1rem; position: relative; }
+    .work-card li::before { content: ''; position: absolute; left: 0; top: 0.65rem; width: 5px; height: 5px; border-radius: 50%; background: var(--gold); }
+    .work-result { margin-top: auto; padding-top: 0.8rem; border-top: 1px solid var(--border); font-size: 0.82rem; color: var(--ink); }
+    .work-note { font-size: 0.76rem; color: var(--muted); font-style: italic; }
+    @media (max-width: 420px) { .work-grid { grid-template-columns: 1fr; } }
+    .ico { margin-right: 0.45em; font-style: normal; }
+    .filters .ico { margin-right: 0.3em; }
+    .more-btn { display: block; margin: 1.6rem auto 0; font: inherit; font-size: 0.85rem; font-weight: 600; padding: 0.55rem 1.4rem;
+      border: 1px solid var(--sage); border-radius: var(--radius); background: none; color: var(--sage); cursor: pointer; }
+    .more-btn:hover { background: var(--sage); color: var(--white); }
+    .more-btn[hidden] { display: none; }
+    .org-list { display: flex; flex-direction: column; gap: 1.2rem; }
+    .org-card { display: grid; grid-template-columns: 240px 1fr; gap: 2rem; background: var(--white); border: 1px solid var(--border);
+      border-left: 3px solid var(--sage); border-radius: var(--radius); padding: 1.6rem 1.8rem; }
+    .org-name { font-family: 'DM Serif Display', serif; font-size: 1.15rem; line-height: 1.25; color: var(--sage); margin-bottom: 0.3rem; }
+    .org-meta { font-size: 0.8rem; color: var(--muted); }
+    .org-span { margin-top: 0.5rem; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.04em; color: var(--gold); }
+    .role + .role { margin-top: 1.4rem; padding-top: 1.2rem; border-top: 1px solid var(--border); }
+    .role-head { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin-bottom: 0.4rem; }
+    .role-title { font-weight: 600; font-size: 1rem; color: var(--ink); }
+    .role-when { font-size: 0.75rem; color: var(--muted); white-space: nowrap; }
+    .more > summary { cursor: pointer; list-style: none; font-size: 0.8rem; font-weight: 600; color: var(--sage); padding: 0.2rem 0 0.2rem 1.2rem; }
+    .more > summary::-webkit-details-marker { display: none; }
+    .more > summary::before { content: '＋'; margin-right: 0.4rem; }
+    .more[open] > summary::before { content: '－'; }
+    @media (max-width: 800px) { .org-card { grid-template-columns: 1fr; gap: 1rem; } }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="#" aria-label="Timothy Castillon – home"><span class="nav-mark" aria-hidden="true">TC</span><span>Timothy Castillon</span></a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#rolefit">Role Fit</a></li>
+    <li><a href="sample-work/aflatoun-sample-work.html">Sample Portfolio</a></li>
+    <li><a href="#work">Work</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#education">Education</a></li>
+    <li class="nav-extra"><a href="#certifications">Certifications</a></li>
+    <li class="nav-extra"><a href="#languages">Languages</a></li>
+    <li class="nav-extra"><a href="#contact">Contact</a></li>
+  </ul>
+  <a class="nav-cta" href="mailto:temcastillon@outlook.com">Get In Touch</a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- HERO -->
+<section id="home">
+  <div class="hero-text">
+    <p class="hero-eyebrow">Based in the Philippines · Available full time, remote · Applying to Aflatoun International</p>
+    <h1 class="hero-name">
+      <span class="ln">Systems and records</span>
+      <span class="ln">that keep working</span>
+      <span class="ln"><em>when people change.</em></span>
+    </h1>
+    <p class="hero-lead">
+      Knowledge and information management professional with 5+ years across the UN system (WMO, UNHCR), government programmes and international development clients. I administer SharePoint and intranet platforms, organise institutional documents, replace manual tracking with simple workflows, and explain systems clearly to colleagues with different levels of technical confidence. Applying for the Systems, Knowledge Management &amp; Procurement Officer consultancy.
+    </p>
+    <div class="hero-actions">
+      <a class="btn-primary" href="sample-work/aflatoun-sample-work.html">🗂️ Sample Portfolio</a>
+      <a class="btn-download" href="Castillon_Resume_AIntl.pdf" target="_blank" rel="noopener">⬇ Download CV</a>
+      <a class="btn-download" href="Castillon_Cover_Letter_AIntl.pdf" target="_blank" rel="noopener">⬇ Cover Letter</a>
+      <a class="btn-outline" href="#rolefit">🎯 Fit for the Role</a>
+      <a class="btn-outline" href="https://tmcastillon01.github.io/PhotoPortfolio/" target="_blank" rel="noopener noreferrer">📷 Field Photography</a>
+      <a class="btn-outline" href="#contact">Get In Touch</a>
+    </div>
+    <a class="hero-notice" href="#contact">
+      <span class="hero-notice-icon">📎</span>
+      <span>My CV and cover letter for the Aflatoun application are available at the bottom of this page.</span>
+      <span class="hero-notice-arrow">↓</span>
+    </a>
+  </div>
+
+  <div class="hero-card">
+    <div class="hero-avatar"><img src="my_picture.png" alt="Timothy Earl Mateo Castillon"></div>
+    <p class="hero-card-name">Timothy Earl Mateo Castillon</p>
+    <p class="hero-card-role">Systems · Knowledge Management · Records &amp; Tracking</p>
+    <div class="badge-row">
+      <span class="badge">🖥️ SharePoint &amp; Intranet</span>
+      <span class="badge">📚 Knowledge Management</span>
+      <span class="badge">🧾 Records &amp; Tracking</span>
+      <span class="badge">🛒 Vendor Comparison</span>
+      <span class="badge">🔐 Access &amp; Confidentiality</span>
+      <span class="badge">🤖 Responsible AI</span>
+    </div>
+    <div class="hero-stats">
+      <div><div class="stat-num">100+</div><div class="stat-lbl">WMO projects tracked in one SharePoint list, replacing Excel trackers</div></div>
+      <div><div class="stat-num">20</div><div class="stat-lbl">Colleagues in a 3-month mentoring pilot, handed over to HR</div></div>
+      <div><div class="stat-num">2</div><div class="stat-lbl">Automated reporting systems built with Forms, Power Automate and Power BI</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="reveal">
+  <p class="section-eyebrow">🧭 Background</p>
+  <h2 class="section-title">About Me</h2>
+  <p class="section-sub">Organisations find out how much they rely on unwritten knowledge when someone leaves. I like making systems and records dependable before that happens.</p>
+  <div class="about-grid">
+    <div class="about-body">
+      <p>
+        At the WMO I worked with HR on onboarding and offboarding roadmaps so departing staff could pass on what was never written down. That is the work I enjoy most: making systems and records dependable enough that the organisation keeps running when people change.
+      </p>
+      <p>
+        I administered WMO’s SharePoint and intranet platforms, replaced Excel trackers with one SharePoint list for 100+ projects, piloted new Microsoft tools with a few users before rollout, and worked with IT colleagues until problems were fixed. IT focal point was never my title, but the work was close to it.
+      </p>
+      <p>
+        My photography and writing project, field/notes, has made me careful with other people’s stories and images, which matters for access permissions on confidential files. I have not prepared purchase orders or kept a contract register, or used Monday.com, Exact Online or Box. I would learn them as I learned WMO’s Microsoft tools, starting with your procurement policy.
+      </p>
+    </div>
+    <div class="about-meta">
+      <div class="meta-item"><div class="meta-label">🎯 Target Role</div><div class="meta-value">Systems, Knowledge Management &amp; Procurement Officer (Consultancy), Aflatoun International</div></div>
+      <div class="meta-item"><div class="meta-label">🌍 Location</div><div class="meta-value">Philippines · remote · available full time</div></div>
+      <div class="meta-item"><div class="meta-label">📬 Addressed to</div><div class="meta-value">Director of Finance &amp; Operations</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ROLE FIT -->
+<section id="rolefit" class="reveal">
+  <p class="section-eyebrow">🎯 Fit for the Role</p>
+  <h2 class="section-title">Mapped to the Aflatoun Role</h2>
+  <p class="section-sub">How my experience lines up with the systems, knowledge management and procurement duties, including where I still have gaps.</p>
+  <div class="pub-grid">
+    <div class="pub-card">
+      <div class="pub-title">🖥️ IT requests, platforms &amp; access</div>
+      <div class="pub-venue">WMO · SharePoint · Microsoft 365</div>
+      <div class="pub-scope">Administered SharePoint and intranet platforms, ran core-user pilots on new Microsoft tools, refined set-up from feedback, completed wider pre-rollout testing, and worked with IT colleagues until problems were fixed.</div>
+    </div>
+    <div class="pub-card">
+      <div class="pub-title">📚 Knowledge management &amp; records</div>
+      <div class="pub-venue">WMO · LGA · UNHCR GPC</div>
+      <div class="pub-scope">Structured, categorised and tagged institutional documents, set metadata and naming standards, kept 22 Hub pages updated with 13 editors, and built onboarding and offboarding roadmaps with HR to capture tacit knowledge.</div>
+    </div>
+    <div class="pub-card">
+      <div class="pub-title">🛒 Procurement &amp; contracts</div>
+      <div class="pub-venue">Vendor comparison · deliverable tracking</div>
+      <div class="pub-scope">Compared vendor offers side by side for the WMO intranet migration to guide selection, and tracked deliverables across 100+ projects with complete, traceable records. I have not prepared purchase orders or kept a contract register.</div>
+    </div>
+    <div class="pub-card">
+      <div class="pub-title">🔐 Child protection &amp; confidentiality</div>
+      <div class="pub-venue">UNHCR · PSEA training · field/notes</div>
+      <div class="pub-scope">Care with what is held, who can see it and what should not be shared, from UNHCR protection work and my own documentary project. Completed PSEA, information security and protection training.</div>
+    </div>
+    <div class="pub-card">
+      <div class="pub-title">⚙️ Automation &amp; responsible AI</div>
+      <div class="pub-venue">Power Automate · Forms · Power BI</div>
+      <div class="pub-scope">Replaced manual Excel tracking with SharePoint lists, Microsoft Forms and Power BI, and built two automated reporting systems. I test AI tools for routine work with attention to confidentiality and human review.</div>
+    </div>
+    <div class="pub-card">
+      <div class="pub-title">🌍 Remote work &amp; where I would be learning</div>
+      <div class="pub-venue">UN agencies · international teams</div>
+      <div class="pub-scope">Multicultural, remote settings are familiar. I have not used Monday.com, Exact Online or Box. I would learn them as I learned WMO’s Microsoft tools, starting with Aflatoun’s procurement policy.</div>
+    </div>
+  </div>
+</section>
+
+<!-- CAMPAIGNS -->
+<section id="work" class="reveal">
+  <p class="section-eyebrow"><span class="ico">🗂️</span>Systems &amp; Knowledge Work</p>
+  <h2 class="section-title">Systems, Records &amp; Adoption</h2>
+  <p class="section-sub">Selected systems, knowledge products and training work, with my role, audience, tools and results. Where no figure was tracked, I say so.</p>
+  <div class="stat-strip" id="statStrip"></div>
+  <div class="filters" id="workFilters" role="group" aria-label="Filter communication work"></div>
+  <div class="work-grid" id="workGrid"></div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="reveal">
+  <p class="section-eyebrow"><span class="ico">💼</span>Career</p>
+  <h2 class="section-title">Professional Experience</h2>
+  <p class="section-sub">Knowledge management, SharePoint and intranet administration, web content and capacity building across international organisations.</p>
+
+  <div class="org-list">
+    <article class="org-card">
+      <div class="org-side"><h3 class="org-name">Multiple International Development Clients</h3><div class="org-meta">Remote</div><div class="org-span">Feb 2025 – present</div></div>
+      <div class="org-roles">
+        <div class="role"><div class="role-head"><span class="role-title">Independent Consultant – Communications &amp; Knowledge Management</span><span class="role-when">February 2025 – Present</span></div>
+          <ul class="tl-ul"><li>Built two automated reporting systems using Microsoft Forms, Power Automate and Power BI, including a donor-reporting dashboard embedded in a client’s website.</li><li>Built and managed websites and knowledge systems (Drupal, SharePoint, HTML/CSS).</li></ul>
+          <details class="more"><summary>More</summary><ul class="tl-ul"><li>Executed digital content strategies, editorial scheduling and multi-channel dissemination for humanitarian and protection initiatives, including a six-month social media calendar built around awareness days.</li><li>Designed and maintained visual branding assets, digital toolkits and reporting workflows for international stakeholders.</li></ul></details>
+        </div>
+      </div>
+    </article>
+    <article class="org-card">
+      <div class="org-side"><h3 class="org-name">World Meteorological Organization (WMO)</h3><div class="org-meta">Geneva, Switzerland</div><div class="org-span">May 2023 – Oct 2024</div></div>
+      <div class="org-roles">
+        <div class="role"><div class="role-head"><span class="role-title">Knowledge and Information Management Support Officer (P1)</span><span class="role-when">November 2023 – October 2024</span></div>
+          <ul class="tl-ul"><li>Replaced scattered Excel trackers with a centralised SharePoint list for 100+ projects used by Programme Managers, refining workflows with PDMU and lead Programme Managers and automating metadata tagging to cut manual entry.</li><li>Evaluated vendors through side-by-side comparisons for the intranet migration to guide selection decisions, and co-led staff adoption and training via segmented Mailchimp campaigns and multi-platform sessions, cutting IT support tickets through clear self-service guidance.</li><li>Administered SharePoint and intranet platforms, running core-user pilots on new Microsoft tools, refining set-up from feedback and completing wider pre-rollout testing.</li></ul>
+          <details class="more"><summary>More</summary><ul class="tl-ul"><li>Partnered with HR on onboarding and offboarding roadmaps to capture tacit knowledge, and coordinated a 3-month internal mentoring pilot across 20 colleagues (10 mentors, 10 mentees) before handing ongoing operations to HR.</li><li>Kept 22 WMO Hub information pages updated alongside 13 content editors, led editor training sessions and supported internal news updates on The Hub.</li><li>Reviewed engagement across 12 Communities of Practice, closed inactive groups, launched priority thematic networks and reported findings to executive boards.</li></ul></details>
+        </div>
+        <div class="role"><div class="role-head"><span class="role-title">Knowledge and Information Management Intern</span><span class="role-when">May 2023 – November 2023</span></div>
+          <ul class="tl-ul"><li>Supported the migration, categorisation and quality checks of institutional documents during the intranet redesign.</li><li>Helped establish the Community-of-Practice networks and produced analytics reports on their activity.</li></ul>
+          <details class="more"><summary>More</summary><ul class="tl-ul"><li>Co-led staff training sessions with my supervisor on Microsoft folder ownership and knowledge management practices.</li></ul></details>
+        </div>
+      </div>
+    </article>
+    <article class="org-card">
+      <div class="org-side"><h3 class="org-name">United Nations High Commissioner for Refugees (UNHCR)</h3><div class="org-meta">Geneva, Switzerland</div><div class="org-span">Sep 2022 – May 2023</div></div>
+      <div class="org-roles">
+        <div class="role"><div class="role-head"><span class="role-title">Communications and Advocacy Intern – Global Protection Cluster (GPC)</span><span class="role-when">September 2022 – May 2023</span></div>
+          <ul class="tl-ul"><li>Grew organic LinkedIn followers by 109.7% and X/Twitter followers by 652 in 6 months (124,373 tweet engagements); integrated a Trello board into the 2023 social media plan; designed and sent the GPC’s Mailchimp newsletters.</li><li>Handled the design and production of GPC publications (reports, guidance, toolkits, 3 Human Rights Engagement newsletters): layout, formatting and photo selection from UNHCR’s Refugee Media library, working from content written by protection officers. Made 30+ banners and infographic-style visuals and edited 4 campaign videos (Adobe Creative Cloud, Canva).</li><li>Designated by my supervisor as decision-owner for the GPC’s public Drupal website: uploaded 300+ materials, kept the 15 Areas of Focus pages updated, and built and archived the Global Protection Forum pages for 2018–2023, serving 15 global operations including conflict-affected contexts.</li></ul>
+          <details class="more"><summary>More</summary><ul class="tl-ul"><li>Provided technical support for all GPC Zoom and Teams webinars and in-person events, including the Humanitarian Networks and Partnerships Weeks (April 2023), and moderated a session at the Global Protection Forum.</li></ul></details>
+        </div>
+      </div>
+    </article>
+    <article class="org-card">
+      <div class="org-side"><h3 class="org-name">Local Government Academy (LGA)</h3><div class="org-meta">Manila, Philippines</div><div class="org-span">Jun 2018 – Sep 2020</div></div>
+      <div class="org-roles">
+        <div class="role"><div class="role-head"><span class="role-title">Project Officer</span><span class="role-when">November 2019 – September 2020</span></div>
+          <ul class="tl-ul"><li>Led “L!stong Ugnayan,” a six-month online discussion series (March to August 2020) for local government officials nationwide on the COVID-19 response, with 3 to 4 live sessions per week: set topics and schedules, coordinated resource speakers and partners, hosted live sessions with Q&amp;A and reported participant feedback to guide later sessions.</li><li>Designed visual identities, multimedia programme decks and digital training collateral for national capacity-building programmes for local government units.</li></ul>
+          <details class="more"><summary>More</summary><ul class="tl-ul"><li>Designed and delivered 5 national asynchronous online training programmes for newly elected officials, in partnership with government agencies, development organizations and academia.</li><li>Produced analytical reports for national stakeholders on international benchmarking and government scholarships for officials studying abroad, using participation and outcome data to recommend programme improvements.</li></ul></details>
+        </div>
+        <div class="role"><div class="role-head"><span class="role-title">Project Assistant</span><span class="role-when">June 2018 – August 2019</span></div>
+          <ul class="tl-ul"><li>Researched and documented 50+ governance initiatives from uncatalogued data into a structured digital knowledge base (the “Innovative Solutions Bank”).</li><li>Supported the delivery of three national training programmes for local government personnel.</li></ul>
+        </div>
+      </div>
+    </article>
+    <article class="org-card">
+      <div class="org-side"><h3 class="org-name">University of the Philippines Diliman</h3><div class="org-meta">Quezon City, Philippines</div><div class="org-span">Aug 2015 – Jul 2017</div></div>
+      <div class="org-roles">
+        <div class="role"><div class="role-head"><span class="role-title">Student Assistantship, NCPAG Library</span><span class="role-when">August 2015 – July 2017</span></div>
+          <ul class="tl-ul"><li>Maintained academic and archival records and supported 20+ academic programmes and events, reducing request turnaround time by 10%.</li></ul>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio" class="reveal">
+  <p class="section-eyebrow">🖥️ Communication Record</p>
+  <h2 class="section-title">Portfolio &amp; Publications</h2>
+  <p class="section-sub">The platforms and reports I helped produce at UNHCR, my own field project, my sample work for this role, and earlier research on climate and resilience.</p>
+
+  <h3 class="cert-subhead">🖥️ Platforms &amp; Projects</h3>
+  <div class="fw-grid">
+    <div class="fw-card">
+      <div class="fw-title"><a href="https://globalprotectioncluster.org/" target="_blank" rel="noopener">UNHCR Global Protection Cluster Public Website</a></div>
+      <div class="fw-org">UNHCR, Geneva</div>
+      <div class="fw-impact">Decision-owner for the Cluster's public Drupal site: 300+ materials uploaded and the 15 Areas of Focus pages kept up to date.</div>
+      <div class="skill-tags"><span class="skill-tag">Drupal</span><span class="skill-tag">Mailchimp</span></div>
+    </div>
+    <div class="fw-card">
+      <div class="fw-title"><a href="https://globalprotectioncluster.org/node/918" target="_blank" rel="noopener">Global Protection Forum (2018–2023) Pages</a></div>
+      <div class="fw-org">UNHCR Global Protection Cluster</div>
+      <div class="fw-impact">Built and archived the Forum pages for 2018–2023.</div>
+    </div>
+    <div class="fw-card">
+      <div class="fw-title"><a href="https://timothycastillon.com" target="_blank" rel="noopener">field/notes: field photography and writing</a></div>
+      <div class="fw-org">Personal documentary project · timothycastillon.com</div>
+      <div class="fw-impact">Photographs and writing on places and the people who live and work in them, including a piece on the trail workers at Vinicunca, Peru. Self-directed, with no audience metrics.</div>
+      <div class="skill-tags"><span class="skill-tag">Photography</span><span class="skill-tag">Field writing</span></div>
+    </div>
+    <div class="fw-card">
+      <div class="fw-title"><a href="sample-work/aflatoun-sample-work.html">Aflatoun sample portfolio (four examples)</a></div>
+      <div class="fw-org">Independent samples · prepared for this application</div>
+      <div class="fw-impact">An IT request and access tracker, a workflow with AI guardrails, a policy register with a naming standard, and a contract and balance tracker. Illustrative data only.</div>
+      <div class="skill-tags"><span class="skill-tag">Access tracking</span><span class="skill-tag">Workflow</span><span class="skill-tag">Policy register</span><span class="skill-tag">Procurement records</span></div>
+    </div>
+  </div>
+
+<h3 class="cert-subhead">📑 Reports</h3>
+  <div class="kp-list">
+    <div class="kp-item">
+      <div class="kp-title">GPC Annual Report 2022</div>
+      <div class="kp-note">Contributed as designer and data visualizer, translating humanitarian metrics into a narrative for donor and member-state advocacy.</div>
+    </div>
+    <div class="kp-item">
+      <div class="kp-title">2022 Global Protection Thematic Forum Report</div>
+      <div class="kp-note">Supported editorial design and synthesis of technical sessions into a policy-oriented reporting format.</div>
+    </div>
+  </div>
+
+<h3 class="cert-subhead">📚 Peer-Reviewed &amp; Scientific Research</h3>
+  <div class="pub-grid">
+    <div class="pub-card">
+      <div class="pub-title"><a href="https://repositorio-aberto.up.pt/handle/10216/147750" target="_blank" rel="noopener">Urban Risk Management and Building Resilience: Effective Disaster Risk Management Strategies in Narok County, Kenya</a></div>
+      <div class="pub-venue">University of Porto, Portugal · 2022</div>
+      <div class="pub-scope">Applied localized GIS and qualitative modeling to assess flood and drought resilience in rapidly urbanizing Kenyan corridors.</div>
+    </div>
+    <div class="pub-card">
+      <div class="pub-title"><a href="https://static1.squarespace.com/static/6237a5a8cc3e680d21b1ea2f/t/63ebad5355c787128a2ee715/1676389761999/SESCAS22_Handout_2022.pdf" target="_blank" rel="noopener">Sex for Water: Assessment of Zimbabwe's Water Shortage and Gender-Based Vulnerabilities</a></div>
+      <div class="pub-venue">University of Basel, Switzerland · 2022 (panel presenter)</div>
+      <div class="pub-scope">Investigative research into the intersection of resource scarcity, governance failures, and human protection risks.</div>
+    </div>
+    <div class="pub-card">
+      <div class="pub-title">Urbanization and the Right to Adequate Housing: Challenges and Opportunities in Dar es Salaam, Tanzania</div>
+      <div class="pub-venue">University of Bordeaux Montaigne, France · 2022</div>
+      <div class="pub-scope">Examined policy effectiveness in securing the right to adequate housing amid rapid urbanization.</div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="reveal">
+  <p class="section-eyebrow">🎓 Academic Background</p>
+  <h2 class="section-title title-rule">Education</h2>
+  <p class="section-sub">A foundation in public administration, climate and resilience, and data science, built across three continents.</p>
+  <div class="edu-grid">
+    <div class="edu-card">
+      <div class="edu-year">2020 – 2022</div>
+      <div class="edu-degree">M.A., EMJMD — European Interdisciplinary Master in African Studies (Climate &amp; Resilience Focus)</div>
+      <div class="edu-school">University of Bordeaux Montaigne · University of Porto · University of Bayreuth</div>
+      <div class="edu-note">Mention Très Bien · Fieldwork in Narok and Nairobi, Kenya · Thesis: Urban Risk Management and Building Resilience</div>
+    </div>
+    <div class="edu-card">
+      <div class="edu-year">2013 – 2019</div>
+      <div class="edu-degree">B.A., Public Administration</div>
+      <div class="edu-school">University of the Philippines – Diliman</div>
+      <div class="edu-note">Quezon City, Philippines</div>
+    </div>
+    <div class="edu-card">
+      <div class="edu-year">2025 – Present</div>
+      <div class="edu-degree">Further Studies</div>
+      <div class="edu-school">Harvard Extension School · DataCamp</div>
+      <div class="edu-note"><strong>Advanced Professional Qualification, Data Science</strong> (Dec 2025 – present, remote)<br><strong>DataCamp Engineering Scholar</strong> (Feb 2026 – present)</div>
+    </div>
+    <div class="edu-card">
+      <div class="edu-year">International Academic Experience</div>
+      <div class="edu-degree">Exchange &amp; Training Programmes</div>
+      <div class="edu-school">Japan · Italy · Singapore · Taiwan · Indonesia</div>
+      <div class="edu-note">Ferris University &amp; Yokohama National University, Japan (2018); University of Trento, Italy (2017–2018); Singapore Management University, Southeast Asian Global Leaders Program, Singapore and Thailand (2017); Southern Taiwan University of Science and Technology, Taiwan (2017); Universitas Airlangga, Indonesia (2016).</div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications" class="reveal">
+  <p class="section-eyebrow">🏅 Credentials</p>
+  <h2 class="section-title title-rule">Certifications</h2>
+  <p class="section-sub">Credentials in project management, data analytics, data governance and AI project management, alongside UN-system compliance training including PSEA and information security.</p>
+
+  <h3 class="cert-subhead">🧭 Programme &amp; Sector</h3>
+  <div class="cert-list-grid">
+    <div class="cert-list-card">
+      <div class="cert-list-title">Google Project Management: Professional Certificate</div>
+      <div class="cert-list-issuer">Google · via Coursera (7 courses)</div>
+      <div class="cert-list-date">Completed Aug 8, 2025</div>
+      <a class="cert-list-verify" href="https://coursera.org/verify/professional-cert/61M3CD7NHHTW" target="_blank" rel="noopener">Verify credential →</a>
+    </div>
+    <div class="cert-list-card">
+      <div class="cert-list-title">Operationalizing Article 6.2 of the Paris Agreement</div>
+      <div class="cert-list-issuer">UN Climate Change Regional Collaboration Centres · UNDP</div>
+      <div class="cert-list-date">Completed Jul 30, 2025</div>
+    </div>
+    <div class="cert-list-card">
+      <div class="cert-list-title">Technical Project Management (TPM) in WASH Emergencies</div>
+      <div class="cert-list-issuer">Oxfam · via DisasterReady</div>
+      <div class="cert-list-date">Completed Aug 2, 2025</div>
+    </div>
+    <div class="cert-list-card">
+      <div class="cert-list-title">Project Management Essentials Certificate</div>
+      <div class="cert-list-issuer">DisasterReady · Cornerstone OnDemand Foundation</div>
+      <div class="cert-list-date">Completed Aug 1, 2025</div>
+    </div>
+    <div class="cert-list-card">
+      <div class="cert-list-title">MEAL Essentials Certificate</div>
+      <div class="cert-list-issuer">DisasterReady · Cornerstone OnDemand Foundation</div>
+      <div class="cert-list-date">Completed Aug 9, 2025</div>
+    </div>
+    <div class="cert-list-card">
+      <div class="cert-list-title">Grant Seeking Essentials Certificate Program</div>
+      <div class="cert-list-issuer">DisasterReady · Cornerstone OnDemand Foundation</div>
+      <div class="cert-list-date">Completed Aug 10, 2025</div>
+    </div>
+    <div class="cert-list-card">
+      <div class="cert-list-title">Introduction to Cognitive Project Management in AI (CPMAI)™</div>
+      <div class="cert-list-issuer">Project Management Institute (PMI)</div>
+      <div class="cert-list-date">Completed Aug 5, 2025</div>
+    </div>
+    <div class="cert-list-card">
+      <div class="cert-list-title">Practical Application of Generative AI for Project Managers</div>
+      <div class="cert-list-issuer">Project Management Institute (PMI)</div>
+      <div class="cert-list-date">Completed Aug 12, 2025</div>
+    </div>
+  </div>
+
+  <button class="cred-toggle" id="credToggle" type="button" aria-expanded="false" aria-controls="credMore">
+    <span class="cred-toggle-label">Show all credentials</span> <span class="cred-toggle-icon" aria-hidden="true">+</span>
+  </button>
+
+  <div id="credMore" class="cred-more" hidden>
+    <h3 class="cert-subhead">📊 Data &amp; Analytics</h3>
+  <div class="cert-badge-grid">
+    <div class="cert-badge-card">
+      <div class="cert-badge-visual">
+        <div class="cert-badge-ring">🎖️</div>
+        <div class="cert-badge-provider">DataCamp</div>
+        <div class="cert-badge-name">Associate Data Analyst</div>
+      </div>
+      <div class="cert-badge-title">Associate Data Analyst</div>
+      <div class="cert-badge-meta">Certified and Valid to 01/07/2028</div>
+      <div class="cert-badge-id">DAA0012314347133</div>
+    </div>
+    <div class="cert-badge-card">
+      <div class="cert-badge-visual">
+        <div class="cert-badge-ring">SQL</div>
+        <div class="cert-badge-provider">DataCamp</div>
+        <div class="cert-badge-name">SQL Associate</div>
+      </div>
+      <div class="cert-badge-title">SQL Associate</div>
+      <div class="cert-badge-meta">Certified and Valid to 06/07/2028</div>
+      <div class="cert-badge-id">SQA0012539546442</div>
+    </div>
+    <div class="cert-badge-card">
+      <div class="cert-badge-visual">
+        <div class="cert-badge-ring">AI</div>
+        <div class="cert-badge-provider">DataCamp</div>
+        <div class="cert-badge-name">AI Fundamentals</div>
+      </div>
+      <div class="cert-badge-title">AI Fundamentals</div>
+      <div class="cert-badge-meta">Certified Jul 7, 2026</div>
+      <div class="cert-badge-id">AIF0025601443549</div>
+    </div>
+    <div class="cert-badge-card">
+      <div class="cert-badge-visual">
+        <div class="cert-badge-ring">DG</div>
+        <div class="cert-badge-provider">DataCamp</div>
+        <div class="cert-badge-name">Data Governance Fundamentals</div>
+      </div>
+      <div class="cert-badge-title">Data Governance Fundamentals</div>
+      <div class="cert-badge-meta">Certified Jul 8, 2026</div>
+      <div class="cert-badge-id">DG0020408954566</div>
+    </div>
+  </div>
+  <p style="font-size:0.85rem;color:var(--muted);margin-bottom:2.4rem;">Also certified: <strong style="color:var(--ink);">Python Data Associate</strong> (DataCamp).</p>
+
+    <h3 class="cert-subhead">🛡️ UN Learning &amp; Compliance</h3>
+  <div class="skill-tags" style="gap:0.6rem;">
+    <span class="skill-tag">BSAFE (UNDSS)</span>
+    <span class="skill-tag">Protection Fundamentals</span>
+    <span class="skill-tag">Prevention of Sexual Exploitation &amp; Abuse (PSEA)</span>
+    <span class="skill-tag">Prevention of Harassment &amp; Abuse of Authority</span>
+    <span class="skill-tag">Fundamentals of Fraud &amp; Corruption Awareness</span>
+    <span class="skill-tag">Information Security Awareness</span>
+  </div>
+  </div>
+</section>
+
+<!-- LANGUAGES -->
+<section id="languages" class="reveal">
+  <p class="section-eyebrow">🌍 Communication</p>
+  <h2 class="section-title">Languages</h2>
+  <p class="section-sub">Native English and Filipino, plus basic French and Portuguese, for working with international teams and partners.</p>
+  
+  <div class="lang-grid">
+    <div class="lang-card">
+      <div class="lang-flag">🇵🇭</div>
+      <div>
+        <div class="lang-name">Filipino</div>
+        <div class="lang-level">Native · C2</div>
+        <div class="lang-bar"><div class="lang-fill" style="width:100%"></div></div>
+      </div>
+    </div>
+    <div class="lang-card">
+      <div class="lang-flag">🇺🇸</div>
+      <div>
+        <div class="lang-name">English</div>
+        <div class="lang-level">Native · C2</div>
+        <div class="lang-bar"><div class="lang-fill" style="width:100%"></div></div>
+      </div>
+    </div>
+    <div class="lang-card">
+      <div class="lang-flag">🇫🇷</div>
+      <div>
+        <div class="lang-name">French</div>
+        <div class="lang-level">Basic · A2</div>
+        <div class="lang-bar"><div class="lang-fill" style="width:40%"></div></div>
+      </div>
+    </div>
+    <div class="lang-card">
+      <div class="lang-flag">🇵🇹</div>
+      <div>
+        <div class="lang-name">Portuguese</div>
+        <div class="lang-level">Basic · A1</div>
+        <div class="lang-bar"><div class="lang-fill" style="width:25%"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="reveal">
+  <p class="section-eyebrow">✉️ Let's Connect</p>
+  <h2 class="section-title">Get In Touch</h2>
+  <p class="section-sub" style="margin: 0 auto 0; text-align:center;">
+    Based in the Philippines, available full time, and applying for the Systems, Knowledge Management &amp; Procurement Officer consultancy at Aflatoun International. Referee contact details are available on request.
+  </p>
+  <div class="contact-links">
+    <a class="contact-chip" href="mailto:temcastillon@outlook.com"><span>✉️</span> temcastillon@outlook.com</a>
+    <a class="contact-chip" href="tel:+639618238674"><span>📞</span> +63 961 823 8674</a>
+    <a class="contact-chip" href="https://twitter.com/timothycastillon" target="_blank"><span>🐦</span> @timothycastillon</a>
+  </div>
+  <div style="margin-top:2rem; display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+    <a class="btn-download" href="Castillon_Resume_AIntl.pdf" target="_blank" rel="noopener">⬇ Download CV (PDF)</a>
+    <a class="btn-download" href="Castillon_Cover_Letter_AIntl.pdf" target="_blank" rel="noopener">⬇ Cover Letter (PDF)</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 <span>Timothy Earl Mateo Castillon</span>. All rights reserved.</p>
+</footer>
+
+<script type="application/json" id="work-data">{"stats": [["100+", "projects in one SharePoint list"], ["12", "Communities of Practice reviewed"], ["22", "Hub pages kept current with 13 editors"], ["20", "colleagues in a mentoring pilot"], ["2", "automated reporting systems"], ["300+", "materials kept on a public Drupal site"]], "tags": ["Systems & automation", "Knowledge & records", "Training & adoption", "Reporting & analytics"], "items": [{"tag": "Systems & automation", "title": "SharePoint project tracker", "org": "World Meteorological Organization", "when": "2023 – 2024", "role": "Built and refined it with PDMU and lead Programme Managers", "aud": "WMO Programme Managers", "tools": "SharePoint lists · automated metadata tagging", "did": ["Replaced scattered Excel trackers with one SharePoint list covering 100+ projects", "Automated metadata tagging to cut manual entry"], "res": "One list of 100+ projects for Programme Managers; no time-saved figure was tracked.", "note": null}, {"tag": "Systems & automation", "title": "Intranet migration: vendor comparison", "org": "World Meteorological Organization", "when": "2023 – 2024", "role": "Compared vendors side by side to guide selection", "aud": "Intranet migration team", "tools": "Side-by-side comparison", "did": ["Reviewed and compared vendor offers for the intranet migration", "Gave the comparison to decision-makers to guide selection"], "res": "Selection decisions backed by a written comparison. I did not handle purchase orders or contracts.", "note": null}, {"tag": "Systems & automation", "title": "SharePoint and Microsoft tool pilots", "org": "World Meteorological Organization", "when": "2023 – 2024", "role": "Administrator; ran pilots and testing", "aud": "Core users, then wider staff", "tools": "SharePoint · Microsoft 365 tools", "did": ["Ran core-user pilots on new Microsoft tools", "Refined set-up from feedback and completed wider pre-rollout testing", "Worked with IT colleagues on problems until they were fixed"], "res": "Tools reached staff after pilot feedback rather than all at once.", "note": null}, {"tag": "Training & adoption", "title": "Intranet adoption campaign", "org": "World Meteorological Organization", "when": "2023 – 2024", "role": "Co-lead for staff adoption and training", "aud": "WMO staff, segmented by department and role", "tools": "Segmented Mailchimp emails · multi-platform sessions", "did": ["Tailored emails and tiered training to each department", "Wrote self-service guidance before launch"], "res": "Fewer IT support tickets after launch; no ticket figure was tracked.", "note": null}, {"tag": "Knowledge & records", "title": "Onboarding and offboarding roadmaps", "org": "World Meteorological Organization", "when": "2023 – 2024", "role": "Partnered with HR; coordinated the mentoring pilot", "aud": "Departing and new staff; 20 pilot participants", "tools": "Roadmaps · mentoring pilot", "did": ["Created onboarding and offboarding roadmaps to capture tacit knowledge", "Coordinated a 3-month mentoring pilot (10 mentors, 10 mentees)", "Handed ongoing operations to HR"], "res": "A repeatable way to pass on knowledge when staff leave.", "note": null}, {"tag": "Reporting & analytics", "title": "Communities of Practice review", "org": "World Meteorological Organization", "when": "2023 – 2024", "role": "Reviewed engagement and reported to executive boards", "aud": "Community members; executive boards", "tools": "SharePoint analytics · participation tracking", "did": ["Reviewed engagement across 12 Communities of Practice", "Closed inactive groups and launched priority thematic networks"], "res": "Clearer picture of which networks were active; findings reported to executive boards.", "note": null}, {"tag": "Knowledge & records", "title": "WMO Hub content and editor network", "org": "World Meteorological Organization", "when": "2023 – 2024", "role": "Content coordination and editor training", "aud": "WMO staff worldwide", "tools": "SharePoint · editor training sessions", "did": ["Kept 22 Hub information pages updated with 13 content editors", "Led editor training and supported internal news updates"], "res": "A maintained set of intranet pages with trained, named editors behind them.", "note": null}, {"tag": "Reporting & analytics", "title": "Automated reporting systems", "org": "Independent consultancy", "when": "Feb 2025 – present", "role": "Designer and builder", "aud": "International development clients and their donors", "tools": "Microsoft Forms · Power Automate · Power BI", "did": ["Built two automated reporting systems", "Embedded a donor-reporting dashboard in a client’s website"], "res": "Reporting clients can update and share without manual compilation; no time-saved figure was tracked.", "note": null}, {"tag": "Knowledge & records", "title": "Document migration and categorisation", "org": "World Meteorological Organization", "when": "May – Nov 2023", "role": "Intern supporting the intranet redesign", "aud": "WMO staff", "tools": "SharePoint · metadata and naming standards", "did": ["Supported migration, categorisation and quality checks of institutional documents", "Helped set up Community-of-Practice networks and reported on their activity"], "res": "Institutional documents moved into a structured, tagged intranet.", "note": null}, {"tag": "Knowledge & records", "title": "Innovative Solutions Bank", "org": "Local Government Academy, Manila", "when": "Jun 2018 – Aug 2019", "role": "Project Assistant; researched and documented the initiatives", "aud": "Local government stakeholders", "tools": "Desk research · digital knowledge base", "did": ["Documented 50+ governance initiatives from uncatalogued data", "Structured them into a digital knowledge base"], "res": "50+ previously uncatalogued initiatives in one structured knowledge base.", "note": null}, {"tag": "Knowledge & records", "title": "GPC public website", "org": "UNHCR Global Protection Cluster", "when": "Sep 2022 – May 2023", "role": "Managed the Drupal site", "aud": "Protection actors across 15 global operations", "tools": "Drupal CMS", "did": ["Uploaded 300+ materials and kept 15 Areas of Focus pages updated", "Built and archived the Global Protection Forum pages for 2018–2023"], "res": "One public hub for 15 field operations to find protection information.", "note": null}]}</script>
+<script>
+  // Mobile nav toggle
+  const navToggle = document.getElementById('navToggle');
+  const navLinks = document.querySelector('.nav-links');
+  navToggle.addEventListener('click', () => {
+    const isOpen = navLinks.classList.toggle('open');
+    navToggle.classList.toggle('open', isOpen);
+    navToggle.setAttribute('aria-expanded', isOpen);
+  });
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    navToggle.classList.remove('open');
+    navToggle.setAttribute('aria-expanded', 'false');
+  }));
+
+  // Scroll-reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in-view');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  revealEls.forEach(el => revealObserver.observe(el));
+
+  // Active nav-link highlighting
+  const sections = document.querySelectorAll('section[id]');
+  const navAnchors = document.querySelectorAll('.nav-links a');
+  const navObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        navAnchors.forEach(a => a.style.color = (a.getAttribute('href') === '#' + entry.target.id) ? 'var(--sage)' : '');
+      }
+    });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  sections.forEach(s => navObserver.observe(s));
+
+  // Credentials toggle
+  const credToggle = document.getElementById('credToggle');
+  const credMore = document.getElementById('credMore');
+  if (credToggle && credMore) {
+    credToggle.addEventListener('click', () => {
+      const open = credMore.hasAttribute('hidden');
+      if (open) credMore.removeAttribute('hidden'); else credMore.setAttribute('hidden', '');
+      credToggle.setAttribute('aria-expanded', open);
+      credToggle.querySelector('.cred-toggle-label').textContent = open ? 'Show fewer credentials' : 'Show all credentials';
+      credToggle.querySelector('.cred-toggle-icon').textContent = open ? '–' : '+';
+    });
+  }
+
+  // Communication work (rendered from JSON)
+  (function () {
+    const d = JSON.parse(document.getElementById('work-data').textContent);
+    const ic = {'Systems & automation':'⚙️','Knowledge & records':'📚','Training & adoption':'🎤','Reporting & analytics':'📊'};
+    const esc = t => String(t).replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+    document.getElementById('statStrip').innerHTML = d.stats.map(x => `<div><div class="n">${esc(x[0])}</div><div class="l">${esc(x[1])}</div></div>`).join('');
+    const grid = document.getElementById('workGrid'), bar = document.getElementById('workFilters');
+    grid.innerHTML = d.items.map(i => `<article class="work-card" data-tag="${esc(i.tag)}">
+      <div class="work-top"><span class="work-tag"><span class="ico">${ic[i.tag] || ''}</span>${esc(i.tag)}</span><span class="work-when">${esc(i.when)}</span></div>
+      <h3 class="work-title">${esc(i.title)}</h3><div class="work-org">${esc(i.org)}</div>
+      <div class="work-row"><b>Role:</b> ${esc(i.role)}</div>
+      <div class="work-row"><b>Audience:</b> ${esc(i.aud)}</div>
+      <div class="work-row"><b>Tools:</b> ${esc(i.tools)}</div>
+      <ul>${i.did.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+      <div class="work-result"><b>Result:</b> ${esc(i.res)}${i.note ? `<div class="work-note">${esc(i.note)}</div>` : ''}</div>
+    </article>`).join('');
+    const cards = [...grid.querySelectorAll('.work-card')], LIMIT = 6;
+    let cur = 'All', all = false;
+    const more = document.createElement('button'); more.type = 'button'; more.className = 'more-btn';
+    grid.after(more);
+    const apply = () => {
+      cards.forEach((c, i) => { c.hidden = cur === 'All' ? (!all && i >= LIMIT) : c.dataset.tag !== cur; });
+      more.hidden = cur !== 'All' || cards.length <= LIMIT;
+      more.textContent = all ? 'Show fewer' : 'Show all ' + cards.length + ' examples';
+    };
+    more.addEventListener('click', () => { all = !all; apply(); });
+    ['All'].concat(d.tags).forEach((t, k) => {
+      const b = document.createElement('button'); b.type = 'button';
+      b.innerHTML = (ic[t] ? '<span class="ico">' + ic[t] + '</span>' : '') + esc(t); if (!k) b.className = 'on';
+      b.addEventListener('click', () => {
+        cur = t; bar.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); apply();
+      });
+      bar.appendChild(b);
+    });
+    apply();
+  })();
+</script>
+
+</body>
+</html>
