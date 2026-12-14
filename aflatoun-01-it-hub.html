@@ -13,10 +13,16 @@
 <div class="notice" role="note"><strong>Sample for a job application.</strong> Prepared for the Systems, Knowledge Management &amp; Procurement Officer (Consultancy) role at Aflatoun International. Independent mock work. Public facts come from Aflatoun’s own pages (numbered sources are on the Sample Work page). Tickets, owners, costs and dates are synthetic. Not official Aflatoun material.</div>
 <div class="pubtog"><button class="chip" data-pubtoggle aria-pressed="false">Highlight what is public</button><span>Green = from Aflatoun’s public pages, with the source number.</span></div></header>
 
-<section id="estate"><div class="wrap"><p class="eyebrow">Step 1 · Know what exists</p><h2 class="t">The public digital estate, mapped</h2>
-<p class="sub">Before any ticket can be routed, the focal point needs one picture of what Aflatoun runs. Outer nodes below were found on public pages; the five internal platforms come from the job posting. Click a node to see what a focal point checks.</p>
-<div class="two" style="grid-template-columns:1.25fr 1fr;align-items:start"><div class="card"><svg id="map" viewBox="0 0 800 470" style="width:100%;height:auto" role="img" aria-label="Hub-and-spoke map of Aflatoun's digital platforms with the IT focal point in the centre"></svg><p class="note"><span class="pubb">public</span> nodes were found on aflatoun.org pages. <span class="syn">internal</span> nodes are named in the job posting; their configuration is not public, so details are illustrative.</p></div>
-<div class="card" id="nd"></div></div></div></section>
+<section id="estate"><div class="wrap"><p class="eyebrow">Step 1 · Know what exists</p><h2 class="t">The public digital space, as an observatory</h2>
+<p class="sub">Each diamond is one routine check the IT focal point would run on a platform. The same <span id="rn"></span> checks sit in three circles: by kind of space, by who looks after them, and by whether the check is on time. Hover a diamond to follow its platform across the circles, click for the profile.</p>
+<div class="ctls"><span class="lg">View</span><span id="rv1" style="display:contents"></span><span class="lg" style="margin-left:.6rem">Colour by</span><span id="rv2" style="display:contents"></span></div>
+<div class="card" style="padding:.6rem .6rem .8rem"><svg id="ro" class="rosvg" viewBox="-50 0 1100 470" role="img" aria-label="Three circles of diamonds. Each diamond is a routine check on one of Aflatoun's platforms, grouped by kind of space, owner and timing."><defs><radialGradient id="gcore" cx="38%" cy="32%" r="75%"><stop offset="0" stop-color="#F5C96B"/><stop offset=".55" stop-color="#e2c68c"/><stop offset="1" stop-color="#C47E22"/></radialGradient></defs></svg>
+<p class="rohint" id="hv" aria-live="polite">Hover or focus a diamond.</p>
+<div class="ctls" id="rl" style="margin:.3rem 0 0"></div></div>
+<p class="note" style="margin:.7rem 0 .4rem"><b>Ask the map:</b></p><div class="ctls" id="rq"></div>
+<div class="ctls" style="margin-top:.8rem"><span class="lg">Platform profile</span><button class="chip" id="pv" aria-label="Previous platform">←</button><select id="rs2" aria-label="Choose platform"></select><button class="chip" id="nx" aria-label="Next platform">→</button></div>
+<div class="card" id="nd"></div>
+<p class="note" style="margin-top:.8rem"><span class="pubb">public</span> platforms were found on aflatoun.org pages. <span class="syn">internal</span> platforms are named in the job posting; their set-up is not public. The checks, owners and due dates are my illustrative proposal, with dates generated for a 13 Dec 2026 sample day.</p></div></section>
 
 <section class="alt" id="tickets"><div class="wrap"><p class="eyebrow">Step 2 · Route and follow through</p><h2 class="t">External IT escalation &amp; ticket tracker</h2>
 <p class="sub">Basic support stays in-house. Anything that touches infrastructure, security, backups or hosting goes to the external provider, then gets tracked to resolution. Sample tickets are tied to real 2026 learning events.</p>
@@ -62,20 +68,52 @@ const ND=[
 ['hr','Careers on BambooHR','pub',15,'Job postings link to aflatoun.bamboohr.com.',['Applicant data access limited','Postings archived after closing'],'HR','Vendor'],
 ['soc','Social channels','pub',16,'The site links YouTube, Facebook, Instagram, X and LinkedIn.',['Admin list reviewed on staff changes','Two-person recovery access','Child images follow the photo rule (Output 03)'],'Communications','Platform support']
 ].map(a=>({id:a[0],n:a[1],k:a[2],s:a[3],w:a[4],c:a[5],o:a[6],e:a[7]}));
-let sel='web';
-function map(){
- const svg=$('map'),cx=400,cy=235,R=178;let h='';
- const pos=ND.map((n,i)=>{const a=i/ND.length*2*Math.PI-Math.PI/2;return[cx+R*1.35*Math.cos(a),cy+R*.98*Math.sin(a)]});
- pos.forEach((p,i)=>{h+='<line x1="'+cx+'" y1="'+cy+'" x2="'+p[0].toFixed(0)+'" y2="'+p[1].toFixed(0)+'" stroke="'+(ND[i].k=='pub'?'#2f6f5a':'#ab7d2c')+'" stroke-opacity=".45" stroke-width="1.6" stroke-dasharray="'+(ND[i].k=='pub'?'0':'5 4')+'"/>'});
- h+='<g><circle cx="'+cx+'" cy="'+cy+'" r="46" fill="#002147" stroke="#ab7d2c" stroke-width="3"/><text x="'+cx+'" y="'+(cy-4)+'" text-anchor="middle" fill="#e2c68c" font-family="DM Serif Display,serif" font-size="14">IT focal</text><text x="'+cx+'" y="'+(cy+13)+'" text-anchor="middle" fill="#fff" font-family="DM Serif Display,serif" font-size="14">point</text></g>';
- ND.forEach((n,i)=>{const p=pos[i],pub=n.k=='pub';
-  h+='<g class="nodeg '+(n.id==sel?'on':'')+'" data-n="'+n.id+'" tabindex="0" role="button" aria-label="'+n.n+'"><circle cx="'+p[0].toFixed(0)+'" cy="'+p[1].toFixed(0)+'" r="27" fill="'+(pub?'#e3f0ea':'#f3ead8')+'" stroke="'+(pub?'#2f6f5a':'#ab7d2c')+'" stroke-width="2"/><text x="'+p[0].toFixed(0)+'" y="'+(p[1]+4).toFixed(0)+'" text-anchor="middle" font-family="Space Mono,monospace" font-size="10" fill="#0b1420">'+(pub?'PUB':'INT')+'</text><text x="'+p[0].toFixed(0)+'" y="'+(p[1]+(p[1]>cy?44:-36)).toFixed(0)+'" text-anchor="middle" font-family="Inter,sans-serif" font-size="11" fill="#0b1420">'+n.n+'</text></g>'});
- svg.innerHTML=h;
- svg.querySelectorAll('.nodeg').forEach(g=>{g.onclick=()=>{sel=g.dataset.n;map();node()};g.onkeydown=e=>{if(e.key=='Enter'||e.key==' '){sel=g.dataset.n;map();node()}}});
-}
-function node(){const n=ND.find(x=>x.id==sel);
- $('nd').innerHTML='<span class="qk">'+(n.k=='pub'?'Observed publicly':'Named in the job posting')+'</span><div class="qt" style="margin:.2rem 0">'+n.n+'</div><p style="font-size:.88rem"><span class="pub" data-src="'+n.s+'">'+n.w+'</span></p><h3 style="margin:.9rem 0 .3rem;font-size:1rem">What the focal point checks</h3><ul style="margin-left:1.1rem;font-size:.85rem;display:grid;gap:.25rem">'+n.c.map(x=>'<li>'+x+'</li>').join('')+'</ul><p style="margin-top:.8rem;font-size:.84rem"><b>Day-to-day owner:</b> '+n.o+' <span class="syn">illustrative</span><br><b>Escalation:</b> '+n.e+' <span class="syn">illustrative</span></p>'}
-map();node();
+const GRP={m365:'Internal core',mon:'Internal core',exact:'Internal core',box:'Internal core',crm:'Internal core',web:'Website & microsites',gmw:'Website & microsites',ic:'Website & microsites',pp:'Learning & partner',acad:'Learning & partner',mail:'Channels & contact',hr:'Channels & contact',soc:'Channels & contact'};
+const OWN={m365:'Officer & IT provider',mon:'Operations',exact:'Finance',box:'Operations',crm:'Partnerships & Learning',web:'Communications',gmw:'Communications',ic:'Communications',pp:'Partnerships & Learning',acad:'Partnerships & Learning',mail:'Officer & IT provider',hr:'HR',soc:'Communications'};
+const SH={'Internal core':'Internal','Website & microsites':'Website','Learning & partner':'Learning','Channels & contact':'Channels','Officer & IT provider':'IT & Officer','Communications':'Comms','Partnerships & Learning':'Partners','Due in 30 days':'Due ≤ 30 d'};
+const LG=[['Internal core','Website & microsites','Learning & partner','Channels & contact'],['Officer & IT provider','Operations','Finance','Communications','Partnerships & Learning','HR'],['Overdue','Due in 30 days','On track']];
+const LN=['1 · Kind of space','2 · Who looks after it','3 · Is the check on time'],CX=[160,500,840],CY=250,RING=[40,66,92,118];
+const SC={'Internal core':'#002147','Website & microsites':'#ab7d2c','Learning & partner':'#2f6f5a','Channels & contact':'#4a8a92'},TC={'Overdue':'#a8402f','Due in 30 days':'#ab7d2c','On track':'#2f6f5a'};
+const IT=[];let gi=0;
+ND.forEach(n=>n.c.forEach(c=>{const off=((gi*53+7)%100)-12;IT.push({i:gi,p:n.id,n:n.n,k:n.k,t:c,sp:GRP[n.id],ow:OWN[n.id],off,due:new Date(Date.UTC(2026,11,13+off)).toISOString().slice(0,10),st:off<0?'Overdue':off<=30?'Due in 30 days':'On track'});gi++}));
+const KEY=[x=>x.sp,x=>x.ow,x=>x.st];
+const POS=LG.map((G,l)=>{const m={},arr=IT.slice().sort((a,b)=>G.indexOf(KEY[l](a))-G.indexOf(KEY[l](b))||a.i-b.i);arr.forEach((x,k)=>{m[x.i]={a:k/arr.length*2*Math.PI-Math.PI/2,r:RING[k%4]}});
+ const mid={};G.forEach(g=>{const ks=arr.map((x,k)=>KEY[l](x)==g?k:-1).filter(k=>k>=0);if(ks.length)mid[g]=((ks[0]+ks[ks.length-1])/2+.5)/arr.length*2*Math.PI-Math.PI/2});m.mid=mid;return m});
+let sel='web',hov=null,view=-1,cb='space',sp=null;
+const fillOf=x=>cb=='space'?SC[x.sp]:TC[x.st];
+const PD=['crm','hr','mail','acad','pp','soc'],PRV=x=>['m365','box','web','gmw','ic','mail'].includes(x.p);
+const PRE=[['What is overdue?',x=>x.st=='Overdue'],['What is on public pages?',x=>x.k=='pub'],['What needs the external provider?',PRV],['What touches personal data?',x=>PD.includes(x.p)]];
+function build(){const svg=$('ro');let h='';
+ for(let l=0;l<3;l++){h+='<g class="cg" id="cg'+l+'"><circle r="132" fill="none" stroke="#e1ddd4" stroke-dasharray="3 5"/>'+RING.map(r=>'<circle r="'+r+'" fill="none" stroke="#efece4"/>').join('')+'<circle r="18" fill="url(#gcore)" stroke="#fff" stroke-width="2"/><text y="4" text-anchor="middle" font-size="11" font-weight="700" fill="#002147">'+(l+1)+'</text>';
+  LG[l].forEach(g=>{const a=POS[l].mid[g];if(a===undefined)return;const c=Math.cos(a),s=Math.sin(a);h+='<text class="sm" x="'+(c*144).toFixed(1)+'" y="'+(s*144+3).toFixed(1)+'" font-size="8.5" fill="#656b76" text-anchor="'+(c<-.25?'end':c>.25?'start':'middle')+'">'+(SH[g]||g)+'</text>'});
+  h+='</g>';
+  h+='<text id="ct'+l+'" x="'+CX[l]+'" y="24" text-anchor="middle" font-size="12" font-weight="700" fill="#002147" letter-spacing=".06em">'+LN[l].toUpperCase()+'</text>'}
+ for(let l=0;l<3;l++)IT.forEach(x=>{h+='<g class="dm" tabindex="0" role="button" data-i="'+x.i+'" data-l="'+l+'" aria-label="'+x.n+': '+x.t+'. '+x.st+'"><path class="b" d="M0 -10.5L5.2 1.5L0 7.5L-5.2 1.5Z"/><path d="M0 -10.5L0 7.5" stroke="rgba(255,255,255,.45)" stroke-width=".7" fill="none"/></g>'});
+ svg.insertAdjacentHTML('beforeend',h);
+ svg.querySelectorAll('.dm').forEach(e=>{const x=IT[+e.dataset.i];
+  e.onmouseenter=e.onfocus=()=>{hov=x.p;$('hv').innerHTML='<b>'+x.n+'</b> · '+x.t+' · <span style="color:#ab7d2c">'+x.ow+'</span> · '+x.st+' ('+x.due+')';paint()};
+  e.onmouseleave=e.onblur=()=>{hov=null;$('hv').textContent='Hover or focus a diamond.';paint()};
+  e.onclick=()=>{pick(x.p)};e.onkeydown=ev=>{if(ev.key=='Enter'||ev.key==' '){ev.preventDefault();pick(x.p)}}})}
+function place(){for(let l=0;l<3;l++){const g=$('cg'+l);let cx=CX[l],s=1,o=1;if(view>=0){if(view==l){cx=500;s=1.3}else{o=0;s=.25}}g.style.transform='translate('+cx+'px,'+CY+'px) scale('+s+')';g.style.opacity=o;const t=$('ct'+l);t.style.opacity=(view<0||view==l)?1:0;t.setAttribute('x',view==l?500:CX[l])}
+ $('ro').querySelectorAll('.dm').forEach(e=>{const x=IT[+e.dataset.i],l=+e.dataset.l,q=POS[l][x.i];let cx=CX[l],s=1,o=1;if(view>=0){if(view==l){cx=500;s=1.3}else{o=0;s=.25}}
+  e.style.transform='translate('+(cx+q.r*s*Math.cos(q.a)).toFixed(1)+'px,'+(CY+q.r*s*Math.sin(q.a)).toFixed(1)+'px) scale('+s+')';e.dataset.vis=o;e.classList.toggle('hid',!o);e.setAttribute('tabindex',o?0:-1)});paint()}
+function paint(){$('ro').querySelectorAll('.dm').forEach(e=>{const x=IT[+e.dataset.i];e.querySelector('.b').setAttribute('fill',fillOf(x));
+  const dim=hov?x.p!=hov:sp?!sp.fn(x):false;e.style.opacity=e.dataset.vis=='0'?0:dim?.14:1;e.classList.toggle('sel',x.p==sel)});
+ const lg=cb=='space'?LG[0]:LG[2],cl=cb=='space'?SC:TC,ky=cb=='space'?KEY[0]:KEY[2];
+ $('rl').innerHTML='<span class="lg">Legend (click to spotlight)</span>'+lg.map(g=>'<button class="chip" data-lg="'+g+'" aria-pressed="'+(!!sp&&sp.name==g)+'"><i class="swt" style="background:'+cl[g]+'"></i>'+g+' · '+IT.filter(x=>ky(x)==g).length+'</button>').join('');
+ $('rl').querySelectorAll('[data-lg]').forEach(b=>b.onclick=()=>{const g=b.dataset.lg;sp=sp&&sp.name==g?null:{name:g,fn:x=>ky(x)==g};paint()});
+ $('rq').innerHTML=PRE.map((q,i)=>'<button class="chip" data-q="'+i+'" aria-pressed="'+(!!sp&&sp.name==q[0])+'">'+q[0]+'</button>').join('')+'<button class="chip" id="qc">Clear</button>';
+ $('rq').querySelectorAll('[data-q]').forEach(b=>b.onclick=()=>{const q=PRE[+b.dataset.q];sp=sp&&sp.name==q[0]?null:{name:q[0],fn:q[1]};paint();if(sp)$('hv').innerHTML='<b>'+IT.filter(q[1]).length+' of '+IT.length+' checks</b> match “'+q[0]+'” (illustrative).'});
+ $('qc').onclick=()=>{sp=null;paint();$('hv').textContent='Hover or focus a diamond.'};
+ const od=IT.filter(x=>x.st=='Overdue').length;$('rn').textContent=IT.length}
+function ctl(){const V=['Three circles','1 · Space','2 · Owner','3 · Timing'];$('rv1').innerHTML=V.map((v,i)=>'<button class="chip" data-v="'+(i-1)+'" aria-pressed="'+(view==i-1)+'">'+v+'</button>').join('');$('rv2').innerHTML=[['space','Space'],['status','Timing']].map(c=>'<button class="chip" data-cb="'+c[0]+'" aria-pressed="'+(cb==c[0])+'">'+c[1]+'</button>').join('');
+ $('rv1').querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{view=+b.dataset.v;ctl();place()});$('rv2').querySelectorAll('[data-cb]').forEach(b=>b.onclick=()=>{cb=b.dataset.cb;sp=null;ctl();paint()})}
+function pick(id){sel=id;$('rs2').value=id;node();paint()}
+function node(){const n=ND.find(x=>x.id==sel),its=IT.filter(x=>x.p==sel),od=its.filter(x=>x.st=='Overdue').length;
+ $('nd').innerHTML='<span class="qk">'+(n.k=='pub'?'Observed publicly':'Named in the job posting')+'</span><div class="qt" style="margin:.2rem 0">'+n.n+'</div><p style="font-size:.88rem"><span class="pub" data-src="'+n.s+'">'+n.w+'</span></p><div class="tw" style="margin:.8rem 0;border:0"><table style="min-width:520px"><thead><tr><th>Routine check <span class="syn">proposed</span></th><th>Looked after by</th><th>Next due</th><th>Status</th></tr></thead><tbody>'+its.map(x=>'<tr><td>'+x.t+'</td><td>'+x.ow+'</td><td>'+x.due+'</td><td><span class="bd '+(x.st=='Overdue'?'c':x.st=='On track'?'e':'n')+'">'+x.st+'</span></td></tr>').join('')+'</tbody></table></div><p style="font-size:.84rem"><b>Escalation:</b> '+n.e+' <span class="syn">illustrative</span><br><b>Sample status:</b> '+its.length+' checks, '+od+' overdue on the sample date.</p>'}
+$('rs2').innerHTML=ND.map(n=>'<option value="'+n.id+'">'+n.n+'</option>').join('');$('rs2').value=sel;$('rs2').onchange=()=>pick($('rs2').value);
+$('pv').onclick=()=>{const i=ND.findIndex(x=>x.id==sel);pick(ND[(i+ND.length-1)%ND.length].id)};$('nx').onclick=()=>{const i=ND.findIndex(x=>x.id==sel);pick(ND[(i+1)%ND.length].id)};
+build();ctl();place();node();
 /* ---------- 2. tickets ---------- */
 const SYS=['Microsoft 365','Box sync & permissions','Monday.com','Webinar platform','Website & hosting','Domain / DNS','Backups & recovery','Security incident','Shared mailbox','Device build','Document findability'];
 const ESC=['Website & hosting','Domain / DNS','Backups & recovery','Security incident','Device build'];
