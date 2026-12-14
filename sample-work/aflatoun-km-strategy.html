@@ -17,7 +17,7 @@
 <section id="teaser"><div class="wrap"><p class="eyebrow">50-second teaser</p><h2 class="t">The idea in seven scenes</h2>
 <p class="sub">An animated walkthrough of the five processes. Press play, drag the bar, or jump to a scene.</p>
 <div class="vp"><div class="vscreen" id="vs"><svg id="vsv" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Animated scene"></svg><div class="vcap" id="vc"></div></div>
-<div class="vbar"><button class="chip" id="pp" aria-label="Play or pause">⏸ Pause</button><button class="chip" id="rp" aria-label="Restart">↺</button><div class="vtrack" id="vt" role="slider" aria-label="Video position" tabindex="0"><i id="vi" style="width:0"></i></div><span class="lg" id="tm" style="color:rgba(255,255,255,.7)">0:00 / 0:49</span><button class="chip dis" id="mu" aria-pressed="false">🔊 Music</button></div>
+<div class="vbar"><button class="chip" id="pp" aria-label="Play or pause">⏸ Pause</button><button class="chip" id="rp" aria-label="Restart">↺</button><div class="vtrack" id="vt" role="slider" aria-label="Video position" tabindex="0"><i id="vi" style="width:0"></i></div><span class="lg" id="tm" style="color:rgba(255,255,255,.7)">0:00 / 0:49</span></div>
 <div class="vscenes" id="vn"></div></div>
 <audio id="bgm" src="aflatoun-teaser-music.mp3" preload="auto" loop></audio>
 <p class="note dis" id="ac" style="margin-top:.6rem"></p></div></section>
@@ -63,18 +63,18 @@ function upd(){const sc=Math.min(N-1,Math.floor(t/DUR));
  if(sc!=cur){cur=sc;$('vsv').innerHTML=SCN[sc][2]();$('vc').innerHTML='<b>'+SCN[sc][0]+'</b>'+SCN[sc][1];document.querySelectorAll('[data-sc]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.sc==sc))}
  $('vi').style.width=(t/TOT*100)+'%';$('tm').textContent=fmt(t)+' / '+fmt(TOT)}
 /* ---- optional soundtrack: aflatoun-teaser-music.mp3 next to this page ---- */
-const bgm=$('bgm'),mb=$('mu');let haveA=false,mon=false,touched=false;
-function aok(){if(haveA)return;if(isFinite(bgm.duration)&&bgm.duration>1){haveA=true;mb.classList.remove('dis');if(CREDIT){$('ac').textContent=CREDIT;$('ac').classList.remove('dis')}}}
+const bgm=$('bgm');let haveA=false,mon=true;
+function aok(){if(haveA)return;if(isFinite(bgm.duration)&&bgm.duration>1){haveA=true;aud(true);if(CREDIT){$('ac').textContent=CREDIT;$('ac').classList.remove('dis')}}}
 ['loadedmetadata','loadeddata','canplay','durationchange'].forEach(ev=>bgm.addEventListener(ev,aok));aok();
 bgm.addEventListener('error',()=>{haveA=false});
-function mset(v){mon=v;mb.setAttribute('aria-pressed',v);mb.textContent=v?'🔊 Music on':'🔇 Music off'}
 function aud(force){if(!haveA)return;
  if(mon&&playing){const want=(t/1000)%bgm.duration;if(force||Math.abs(bgm.currentTime-want)>.35)bgm.currentTime=want;
   const rem=(TOT-t)/1000;bgm.volume=Math.max(0,Math.min(1,t/1500,rem/3))*.8;
-  if(bgm.paused){const pr=bgm.play();if(pr&&pr.catch)pr.catch(()=>mset(false))}}
+  if(bgm.paused){const pr=bgm.play();if(pr&&pr.catch)pr.catch(()=>{})}}
  else if(!bgm.paused)bgm.pause()}
-function autoOn(){if(haveA&&!touched){touched=true;mset(true)}}
-mb.onclick=()=>{touched=true;mset(!mon);aud(true)};mset(false);
+function autoOn(){}
+/* browsers only allow sound after a click or key press: start the music on the first one anywhere on the page */
+['pointerdown','keydown','touchstart'].forEach(ev=>document.addEventListener(ev,()=>{aud(true)},{once:true,passive:true}));
 function frame(ts){if(!last)last=ts;const dt=Math.min(100,ts-last);last=ts;if(playing){t+=dt;if(t>=TOT){t=TOT-1;playing=false;setBtn()}}upd();aud();requestAnimationFrame(frame)}
 $('pp').onclick=()=>{autoOn();if(t>=TOT-1){t=0;cur=-1}playing=!playing;setBtn();aud(true)};
 $('rp').onclick=()=>{autoOn();t=0;cur=-1;playing=true;setBtn();aud(true)};

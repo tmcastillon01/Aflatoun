@@ -176,3 +176,8 @@ body.showpub .card .pub,body.showpub td .pub{white-space:normal}
 .disc-n circle.core{transition:r .3s,stroke-width .3s}
 .disc-n:hover circle.core,.disc-n:focus circle.core,.disc-n.on circle.core{stroke:#002147;stroke-width:3}
 @media(max-width:900px){.rosvg text.sm{display:none}}
+
+/* smaller teaser player: never taller than the window */
+.vp{width:min(100%,760px,calc((100vh - 240px)*16/9));min-width:min(100%,520px);margin:0 auto}
+.vcap{font-size:clamp(.78rem,1.4vw,.98rem)}
+.vcap b{font-size:clamp(1rem,2vw,1.45rem)}
