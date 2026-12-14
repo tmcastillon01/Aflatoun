@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
+<meta name="robots" content="noindex, nofollow"/>
+<title>Procurement &amp; Contract Tracker – Timothy Castillon | Aflatoun Systems, KM &amp; Procurement Officer Application</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="aflatoun-shared.css"/>
+<script src="aflatoun-protect.js" defer></script>
+</head><body>
+<nav><a class="nav-logo" href="aflatoun-sample-work.html"><span class="nav-mark">TC</span><span>Timothy Castillon</span></a>
+<ul class="nav-links"><li><a href="#roles">Who decides</a></li><li><a href="#check">Completeness check</a></li><li><a href="#register">Contract register</a></li><li><a href="#balance">Balances</a></li><li><a href="#consultants">Consultant database</a></li></ul>
+<a class="nav-cta" href="aflatoun-sample-work.html">← Sample Work</a></nav>
+<header class="hero"><p class="hero-eyebrow">Output 04 · Procurement &amp; contract administration</p><h1 class="hero-name">Compliance Checklist, Contract Register &amp; <em>Balance Tracker</em></h1><p class="hero-lead">Structured, audit-ready administration: complete files, consistent records, visible balances and expiry dates. Approvals and payments stay with the people authorised to make them.</p>
+<div class="notice" role="note"><strong>Sample for a job application.</strong> Prepared for the Systems, Knowledge Management &amp; Procurement Officer (Consultancy) role at Aflatoun International. Independent mock work. <strong>Procurement administration is the area where my direct experience is thinnest</strong>, so this sample shows how I would keep records, checks and reminders accurate, not procurement decisions. Thresholds, suppliers, values and dates are synthetic placeholders to be replaced by Aflatoun’s procurement policy.</div>
+<div class="pubtog"><button class="chip" data-pubtoggle aria-pressed="false">Highlight what is public</button><span>Green = from Aflatoun’s public pages or the job posting, with the source number.</span></div></header>
+
+<section id="roles"><div class="wrap"><p class="eyebrow">Boundaries first</p><h2 class="t">Who decides, and what the Officer does</h2>
+<p class="sub"><span class="pub" data-src="15">Procurement approvals, supplier selection decisions and payment authorisation remain with the designated budget holders and authorised approvers.</span> The Officer’s part is to make sure the file is complete, consistent and traceable before it moves on. Click a role.</p>
+<div class="ctls" id="rl"></div><div class="two"><div class="card" id="rd"></div><div class="card"><h3>The Officer’s role in one line</h3><div class="verdict ok" style="margin-bottom:.8rem"><b>Prepares and checks.</b> Does not approve, select suppliers or authorise payment.</div><ul style="margin-left:1.1rem;font-size:.86rem;display:grid;gap:.3rem"><li>Prepares purchase orders from approved requests</li><li>Checks supplier details, budget codes and amounts across Monday.com and Exact Online</li><li>Reviews files for ToRs, quotations, selection records, approvals and authorised exceptions</li><li>Prepares contracts from approved templates and coordinates signature and filing</li><li>Keeps the register and reminds owners before expiry or limits</li></ul></div></div></div></section>
+
+<section class="alt" id="check"><div class="wrap"><p class="eyebrow">Area 4 · Before it moves forward</p><h2 class="t">Pre-approval document completeness check</h2>
+<p class="sub">Pick a sample request, change the amount or tick what is on file, and fix mismatches between systems. The checker says whether the file is ready to route for approval and drafts the gap note.</p>
+<div class="ctls"><label class="fl-in">Sample request<select id="rq"></select></label><label class="fl-in">Amount (€)<input type="number" id="am" min="0" step="100" style="width:130px"></label><span class="lg">Placeholder thresholds: under €2,500 · €2,500–14,999 · €15,000+. Replace with the real procurement policy.</span></div>
+<div class="two"><div class="card"><h3>Documents required</h3><div id="dc"></div></div>
+<div class="card"><h3>Monday.com vs. Exact Online</h3><div class="tw" style="border:0"><table style="min-width:420px"><thead><tr><th>Field</th><th>Monday.com</th><th>Exact Online</th><th></th></tr></thead><tbody id="xs"></tbody></table></div></div></div>
+<div class="two"><div id="vd"></div><div class="card"><h3>Gap note to the requester</h3><textarea id="gn" readonly aria-label="Generated gap note"></textarea></div></div></div></section>
+
+<section id="register"><div class="wrap"><p class="eyebrow">Area 4 · Contract register</p><h2 class="t">Contract &amp; consultancy register</h2>
+<p class="sub">One list shows owner, deliverables, value, dates, renewal notice and follow-up. Change the “as of” date to see expiry alerts move. Click a row for the file trail and a reminder to the contract owner.</p>
+<div class="ctls"><label class="fl-in">As of<input type="date" id="ad" value="2026-12-13"></label><span id="cf" style="display:contents"></span><input type="search" id="cq" placeholder="Search contracts…" aria-label="Search contracts"><span class="lg" id="cc"></span></div>
+<div class="kpis" id="ck"></div>
+<div class="tw"><table style="min-width:980px"><thead><tr><th>Contract</th><th>Type</th><th>Owner (role)</th><th>Value (€)</th><th>Start → end</th><th>Status</th><th>Next action</th></tr></thead><tbody id="cb"></tbody></table></div></div></section>
+
+<section class="alt" id="balance"><div class="wrap"><p class="eyebrow">Area 4 · Framework and zero-hour arrangements</p><h2 class="t">Hours, spend &amp; remaining balance</h2>
+<p class="sub">Drag the hours used. The tracker converts to spend, shows what is left, projects where the contract will end and warns the owner at 80% and 100%. Agreed hours and rates are placeholders.</p>
+<div id="bl"></div></div></section>
+
+<section id="consultants"><div class="wrap"><p class="eyebrow">Area 4 · Consultant database</p><h2 class="t">Pre-qualified consultant records</h2>
+<p class="sub">Searchable by expertise and language, with qualification dates and the last evaluation score so re-evaluations are not missed. Records are fictional.</p>
+<div class="ctls"><span id="ce" style="display:contents"></span><input type="search" id="cs" placeholder="Search…" aria-label="Search consultants"></div>
+<div class="tw"><table style="min-width:860px"><thead><tr><th>Record</th><th>Expertise</th><th>Languages</th><th>Pre-qualified until</th><th>Last evaluation</th><th>Flag</th></tr></thead><tbody id="cr"></tbody></table></div>
+<p class="note">Languages mirror the five used in recent learning events: <span class="pub" data-src="8">Arabic, English, French, Russian and Spanish</span>.</p></div></section>
+
+<section class="src"><div class="wrap"><div class="disc" role="note"><p class="eyebrow">Disclaimer</p><p>Prepared for the Systems, Knowledge Management &amp; Procurement Officer (Consultancy) role at Aflatoun International. Independent mock work, not official Aflatoun material.</p><p>Aflatoun International has not reviewed, endorsed or contributed to this sample. Suppliers, consultants, values, hours, rates, thresholds and dates are invented; job-posting duties are quoted only to show what the work involves. No real procurement decision is represented.</p></div><p class="note">Numbered public sources for all samples are listed once, on the <a href="aflatoun-sample-work.html#sources" style="text-decoration:underline">Sample Work page</a>.</p></div></section>
+<footer><p>© 2026 <span>Timothy Earl Mateo Castillon</span>. Synthetic data for illustration only.</p></footer>
+<script>
+const $=i=>document.getElementById(i),eur=n=>'€'+Math.round(n).toLocaleString();
+/* ---- roles ---- */
+const RO=[['Requester','Raises the request with a clear brief or terms of reference and a budget code.','Does not choose the supplier alone.'],['Budget holder','Decides to proceed, approves the request and owns the spend.','Decision stays here.'],['Officer (this role)','Checks the file, prepares the PO and contract from approved templates, keeps the register and reminders.','Does not approve, select or pay.'],['Finance','Confirms budget, records the PO and processes payment once authorised.','Payment rules follow Finance policy.'],['Authorised approver','Gives final approval and signs where policy requires it, including any exception.','Only they can authorise exceptions.']];let rs=2;
+$('rl').innerHTML=RO.map((r,i)=>'<button class="chip" data-r="'+i+'">'+r[0]+'</button>').join('');
+document.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{rs=+b.dataset.r;rl()});
+function rl(){document.querySelectorAll('[data-r]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.r==rs));const r=RO[rs];$('rd').innerHTML='<span class="qk">'+(rs==2?'This role':'Another role')+'</span><div class="qt" style="margin:.2rem 0">'+r[0]+'</div><p style="font-size:.9rem"><b>Does:</b> '+r[1]+'</p><p style="font-size:.9rem;margin-top:.4rem"><b>Boundary:</b> '+r[2]+'</p><div class="sb" style="margin-top:1rem;height:20px">'+RO.map((x,i)=>'<i style="flex:1;background:'+(i==rs?'#ab7d2c':'#e9edf3')+'"></i>').join('')+'</div><p class="lg">Request → decision → check → budget → authorisation</p>'}rl();
+/* ---- completeness ---- */
+const RQ=[
+{n:'Annual report layout and design',a:6800,m:[['Budget code','COM-2026-04','COM-2026-40'],['Supplier','Studio A (sample)','Studio A (sample)'],['Amount','6,800','6,800']],h:{brief:1,sel:0,appr:1,dir:0,exc:0},q:2},
+{n:'Interpretation for learning events (framework)',a:12400,m:[['Budget code','EVT-2026-11','EVT-2026-11'],['Supplier','Language Pool B (sample)','Language Pool B (sample)'],['Amount','12,400','12,040']],h:{brief:1,sel:1,appr:0,dir:0,exc:0},q:1},
+{n:'Webinar platform licence top-up',a:1900,m:[['Budget code','COM-2026-02','COM-2026-02'],['Supplier','Platform vendor (sample)','Platform vendor (sample)'],['Amount','1,900','1,900']],h:{brief:1,sel:0,appr:1,dir:0,exc:0},q:0},
+{n:'MERL workshop facilitation (non-HR consultancy)',a:18500,m:[['Budget code','PRG-2026-07','PRG-2026-07'],['Supplier','Facilitation Co. (sample)','Facilitation Collective (sample)'],['Amount','18,500','18,500']],h:{brief:1,sel:1,appr:1,dir:0,exc:0},q:1}];
+RQ.forEach(r=>{r.fix={};r.m.forEach((x,i)=>{r.fix[i]=x[1]==x[2]})});
+let ri=0;$('rq').innerHTML=RQ.map((r,i)=>'<option value="'+i+'">'+r.n+'</option>').join('');
+$('rq').onchange=()=>{ri=+$('rq').value;$('am').value=RQ[ri].a;chk()};$('am').oninput=()=>{RQ[ri].a=+$('am').value||0;chk()};$('am').value=RQ[0].a;
+const needQ=a=>a<2500?0:a<15000?2:3;
+function chk(){const r=RQ[ri],a=r.a,nq=needQ(a),L=[];
+ L.push(['brief','Terms of reference or request brief',1,r.h.brief,'bool']);
+ L.push(['appr','Budget holder approval recorded',1,r.h.appr,'bool']);
+ if(nq)L.push(['q','Quotations on file ('+nq+' needed)',1,r.q>=nq,'num']);
+ if(a>=2500)L.push(['sel','Selection record',1,r.h.sel,'bool']);
+ if(a>=15000)L.push(['dir','Additional senior approval',1,r.h.dir,'bool']);
+ if(nq&&r.q<nq)L.push(['exc','Authorised exception (fewer quotes than required)',1,r.h.exc,'bool']);
+ const gaps=L.filter(x=>x[0]=='exc'?false:!x[3]);const excOk=L.find(x=>x[0]=='exc');if(excOk&&!excOk[3])gaps.push(excOk);
+ const qOk=L.find(x=>x[0]=='q');const gapsFinal=gaps.filter(g=>!(g[0]=='q'&&excOk&&excOk[3]));
+ $('dc').innerHTML=L.map(x=>{const miss=gapsFinal.includes(x);return x[4]=='num'?'<div class="check '+(miss?'miss':'')+'"><span style="flex:1">'+x[1]+'</span><input type="number" min="0" max="9" value="'+r.q+'" data-q style="width:60px"></div>':'<label class="check '+(miss?'miss':'')+'"><input type="checkbox" data-k="'+x[0]+'" '+(x[3]?'checked':'')+'><span>'+x[1]+(miss?'<small>Missing</small>':'')+'</span></label>'}).join('');
+ document.querySelectorAll('#dc [data-k]').forEach(c=>c.onchange=()=>{r.h[c.dataset.k]=c.checked?1:0;chk()});const qi=document.querySelector('#dc [data-q]');if(qi)qi.onchange=()=>{r.q=+qi.value;chk()};
+ $('xs').innerHTML=r.m.map((x,i)=>{const same=x[1]==x[2]||r.fix[i];return'<tr><td><b>'+x[0]+'</b></td><td>'+x[1]+'</td><td style="'+(same?'':'background:#fbeeea')+'">'+(r.fix[i]&&x[1]!=x[2]?x[1]+' <small>corrected</small>':x[2])+'</td><td>'+(same?'<span class="bd e">match</span>':'<button class="chip" data-x="'+i+'">Mark corrected</button>')+'</td></tr>'}).join('');
+ document.querySelectorAll('[data-x]').forEach(b=>b.onclick=()=>{r.fix[+b.dataset.x]=true;chk()});
+ const mm=r.m.filter((x,i)=>!(x[1]==x[2]||r.fix[i]));const tot=gapsFinal.length+mm.length;
+ $('vd').innerHTML='<div class="verdict '+(tot?'warn':'ok')+'"><b>'+(tot?'Return to requester: '+tot+' open item'+(tot>1?'s':'')+'.':'Ready to route for approval.')+'</b> '+(tot?'The file is not complete or consistent yet.':'Complete and consistent. Approval stays with the budget holder and authorised approver.')+'<br><span class="lg">Amount '+eur(a)+' · '+(nq?nq+' quotations needed':'no quotations needed')+'</span></div>';
+ $('gn').value=tot?'Hi,\n\nBefore "'+r.n+'" can go for approval, please send or confirm:\n'+gapsFinal.map(g=>'- '+g[1]).concat(mm.map(x=>'- '+x[0]+' differs between Monday.com ('+x[1]+') and Exact Online ('+x[2]+')')).join('\n')+'\n\nOnce these are on file I will route it to the budget holder. I do not approve or select suppliers; I only check that the file is complete.\n\nThanks':'No gaps. File checked for: brief, approvals, quotations/selection record (per thresholds), and consistent supplier, budget code and amount in Monday.com and Exact Online. Routing for approval.'}
+chk();
+/* ---- register ---- */
+const CT=[
+['C-01','Annual report layout and design','Supplier','Communications lead',6800,'2026-09-01','2027-01-31','2027-02-15',null],
+['C-02','Interpretation framework (EN, FR, AR, RU, ES)','Consultancy framework','Events lead',24000,'2026-01-15','2027-01-14','2026-11-15',[300,80,212]],
+['C-03','MERL workshop facilitation','Consultancy','Programmes lead',18500,'2026-10-01','2027-03-31','2027-03-31',[150,120,96]],
+['C-04','Website maintenance and hosting support','Service contract','Communications lead',11000,'2026-01-01','2026-12-31','2026-10-31',null],
+['C-05','Webinar platform licence','Supplier','Communications lead',1900,'2026-02-01','2027-01-31','2026-12-31',null],
+['C-06','Curriculum supplement translation','Consultancy','Programmes lead',9200,'2025-11-01','2026-11-30','2026-11-30',[130,70,38]],
+['C-07','Partner Platform hosting','Service contract','Partnerships lead',2400,'2026-05-05','2027-05-04','2027-04-04',null]
+].map(a=>({id:a[0],n:a[1],t:a[2],o:a[3],v:a[4],s:a[5],e:a[6],r:a[7],b:a[8]}));
+let cs='All',cq='';const co=new Set();
+const asof=()=>new Date($('ad').value+'T00:00:00'),dd=x=>Math.round((new Date(x+'T00:00:00')-asof())/864e5);
+const cst=c=>{const d=dd(c.e);return d<0?'Expired':d<=60?'Expiring':'Active'};
+const CB={Active:'e',Expiring:'c',Expired:'n'};
+$('cf').innerHTML=['All','Active','Expiring','Expired'].map(x=>'<button class="chip" data-c="'+x+'">'+x+'</button>').join('');
+document.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{cs=b.dataset.c;reg()});$('ad').onchange=()=>{reg();bal()};$('cq').oninput=e=>{cq=e.target.value.toLowerCase();reg()};
+$('cb').onclick=e=>{const r=e.target.closest('tr[data-r]');if(r){const k=r.dataset.r;co.has(k)?co.delete(k):co.add(k);reg()}};
+const TL=[['Request logged',-30,'Requester'],['Terms of reference attached',-28,'Requester'],['Quotations received',-21,'Officer files'],['Selection record completed',-14,'Budget holder decides'],['Approval recorded',-10,'Authorised approver'],['PO prepared and checked',-9,'Officer prepares'],['Contract signed and filed',-2,'Authorised signatory'],['Evaluation due',15,'Contract owner']];
+const addD=(d,n)=>{const x=new Date(d+'T00:00:00');x.setDate(x.getDate()+n);return x.toISOString().slice(0,10)};
+function nxt(c){const s=cst(c);if(s=='Expired')return'Confirm closure; check outstanding documents and evaluation';if(s=='Expiring')return dd(c.r)<0?'Renewal notice date passed: owner decision needed':'Remind owner of renewal decision';return dd(c.r)<=30?'Renewal notice due soon':'No action'}
+function mail(c){return 'Subject: '+c.id+' – '+c.n+': '+cst(c).toLowerCase()+' ('+c.e+')\n\nHi,\n\nThis contract ends on '+c.e+' ('+(dd(c.e)<0?Math.abs(dd(c.e))+' days ago':'in '+dd(c.e)+' days')+'). Renewal notice date: '+c.r+'.\n\nCould you tell me by this week whether you want to renew, re-tender or close it? I will then update the register, request the service evaluation, and check the file is complete for audit. Approval and supplier decisions stay with you and the authorised approver.\n\nThanks'}
+function reg(){document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c==cs));
+ const all=CT.map(c=>Object.assign({},c,{st:cst(c)})),f=all.filter(c=>(cs=='All'||c.st==cs)&&(!cq||(c.id+c.n+c.o+c.t).toLowerCase().includes(cq)));
+ $('ck').innerHTML=[[all.length,'contracts in the register'],[eur(all.reduce((t,c)=>t+c.v,0)),'total value under management'],[all.filter(c=>c.st=='Expiring').length,'expiring within 60 days'],[all.filter(c=>c.st=='Expired').length,'expired: close out or renew']].map(k=>'<div class="kpi"><b>'+k[0]+'</b><span>'+k[1]+'</span></div>').join('');
+ $('cc').textContent='Showing '+f.length+' of '+all.length;
+ $('cb').innerHTML=f.map(c=>{const o=co.has(c.id);let h='<tr data-r="'+c.id+'"><td><b>'+(o?'▾ ':'▸ ')+c.id+'</b><small>'+c.n+'</small></td><td>'+c.t+'</td><td>'+c.o+'</td><td>'+c.v.toLocaleString()+'</td><td>'+c.s+' → '+c.e+'<small>'+(dd(c.e)<0?Math.abs(dd(c.e))+' days ago':dd(c.e)+' days left')+'</small></td><td><span class="bd '+CB[c.st]+'">'+c.st+'</span></td><td>'+nxt(c)+'</td></tr>';
+  if(o)h+='<tr class="dt"><td colspan="7"><div class="two" style="margin:0;grid-template-columns:1fr 1fr"><div><b style="font-family:Space Mono,monospace;font-size:.7rem;color:#ab7d2c;text-transform:uppercase">File trail (sample)</b><div style="margin-top:.4rem">'+TL.map(t=>{const d=addD(t[1]>0?c.e:c.s,t[1]);return'<div class="lane" style="grid-template-columns:90px 1fr;padding:.25rem 0"><span class="lg">'+d+'</span><span>'+t[0]+' <span class="lg">· '+t[2]+'</span></span></div>'}).join('')+'</div></div><div><b style="font-family:Space Mono,monospace;font-size:.7rem;color:#ab7d2c;text-transform:uppercase">Reminder to contract owner</b><textarea readonly style="margin-top:.4rem;min-height:230px">'+mail(c)+'</textarea></div></div></td></tr>';return h}).join('')||'<tr><td colspan="7">No contracts match.</td></tr>';
+ document.querySelectorAll('#cb textarea').forEach(t=>t.onclick=e=>e.stopPropagation())}
+reg();
+/* ---- balances ---- */
+function bal(){const B=CT.filter(c=>c.b);
+ $('bl').innerHTML=B.map(c=>{const [cap,rate,used]=c.b,spent=used*rate,tot=cap*rate,rem=cap-used,pct=used/cap,el=Math.max(.02,Math.min(1,(asof()-new Date(c.s+'T00:00:00'))/(new Date(c.e+'T00:00:00')-new Date(c.s+'T00:00:00')))),proj=used/el,lvl=pct>=1?'no':pct>=.8?'warn':'ok';
+  return'<div class="card" style="margin-bottom:1rem"><div class="rowfl" style="justify-content:space-between"><div><span class="qk">'+c.id+' · '+c.o+'</span><div class="qt">'+c.n+'</div></div><span class="bd '+({ok:'e',warn:'c',no:'n'}[lvl])+'">'+(pct>=1?'limit reached':pct>=.8?'80% warning':'within limit')+'</span></div>'+
+  '<div class="kpis" style="margin:.8rem 0"><div class="kpi"><b>'+used+' / '+cap+' h</b><span>hours used / agreed</span></div><div class="kpi"><b>'+eur(spent)+'</b><span>spent of '+eur(tot)+' at €'+rate+'/h</span></div><div class="kpi"><b>'+rem+' h</b><span>remaining ('+eur(rem*rate)+')</span></div><div class="kpi"><b>'+Math.round(proj)+' h</b><span>projected by contract end</span></div></div>'+
+  '<div class="sb" style="height:18px"><i style="flex:'+Math.min(used,cap)+';background:'+({ok:'#2f6f5a',warn:'#c9833f',no:'#a8402f'}[lvl])+'"></i><i style="flex:'+Math.max(cap-used,.01)+';background:#e9edf3"></i></div>'+
+  '<div class="sl" style="margin-top:.6rem"><label>Log hours used (drag)</label><input type="range" min="0" max="'+Math.round(cap*1.2)+'" value="'+used+'" data-h="'+c.id+'"><b>'+used+'</b></div>'+
+  '<p class="note">'+(proj>cap?'At the current pace this will exceed the agreed hours by about '+Math.round(proj-cap)+' h. Tell the contract owner and Finance before the limit.':'On pace to finish inside the agreed hours.')+' Rate and cap are placeholders.</p></div>'}).join('');
+ document.querySelectorAll('[data-h]').forEach(r=>r.oninput=()=>{CT.find(c=>c.id==r.dataset.h).b[2]=+r.value;bal();document.querySelector('[data-h="'+r.dataset.h+'"]').focus()})}
+bal();
+/* ---- consultants ---- */
+const CR=[['Consultant 01 (sample)',['Interpretation'],['Arabic','English'],'2027-06-30',4.5],['Consultant 02 (sample)',['Interpretation','Translation'],['French','English','Spanish'],'2027-03-15',4.2],['Consultant 03 (sample)',['Facilitation','MERL'],['English'],'2026-12-31',3.8],['Consultant 04 (sample)',['Graphic design'],['English'],'2027-09-01',4.7],['Consultant 05 (sample)',['Translation'],['Russian','English'],'2026-11-20',4.0],['Consultant 06 (sample)',['Web / IT'],['English'],'2027-02-10',3.5]].map(a=>({n:a[0],x:a[1],l:a[2],u:a[3],s:a[4]}));
+let xf='All',cs2='';const XL=['All',...new Set(CR.flatMap(c=>c.x))];
+$('ce').innerHTML=XL.map(x=>'<button class="chip" data-x2="'+x+'">'+x+'</button>').join('');
+document.querySelectorAll('[data-x2]').forEach(b=>b.onclick=()=>{xf=b.dataset.x2;cons()});$('cs').oninput=e=>{cs2=e.target.value.toLowerCase();cons()};
+function cons(){document.querySelectorAll('[data-x2]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.x2==xf));
+ $('cr').innerHTML=CR.filter(c=>(xf=='All'||c.x.includes(xf))&&(!cs2||(c.n+c.x+c.l).toLowerCase().includes(cs2))).map(c=>{const d=dd(c.u),fl=d<0?['n','Qualification expired']:d<=90?['c','Re-evaluate within 90 days']:c.s<3.8?['c','Low score: review']:['e','OK'];return'<tr><td><b>'+c.n+'</b></td><td>'+c.x.join(', ')+'</td><td>'+c.l.join(', ')+'</td><td>'+c.u+'<small>'+(d<0?Math.abs(d)+' days ago':'in '+d+' days')+'</small></td><td>'+c.s.toFixed(1)+' / 5</td><td><span class="bd '+fl[0]+'">'+fl[1]+'</span></td></tr>'}).join('')||'<tr><td colspan="6">No records match.</td></tr>'}
+cons();$('ad').addEventListener('change',cons);
+</script></body></html>
