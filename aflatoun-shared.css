@@ -181,3 +181,9 @@ body.showpub .card .pub,body.showpub td .pub{white-space:normal}
 .vp{width:min(100%,760px,calc((100vh - 240px)*16/9));min-width:min(100%,520px);margin:0 auto}
 .vcap{font-size:clamp(.78rem,1.4vw,.98rem)}
 .vcap b{font-size:clamp(1rem,2vw,1.45rem)}
+
+/* teaser: caption sits in its own strip under the picture, never on top of it */
+.vscreen{aspect-ratio:auto;display:flex;flex-direction:column}
+.vscreen svg{height:auto;aspect-ratio:16/9;flex:none}
+.vcap{position:static;background:rgba(0,19,43,.92);padding:.8rem 5% 1rem;min-height:6.2em}
+.vp{width:min(100%,760px,calc((100vh - 330px)*16/9))}

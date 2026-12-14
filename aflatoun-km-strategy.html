@@ -74,7 +74,9 @@ function aud(force){if(!haveA)return;
  else if(!bgm.paused)bgm.pause()}
 function autoOn(){}
 /* browsers only allow sound after a click or key press: start the music on the first one anywhere on the page */
-['pointerdown','keydown','touchstart'].forEach(ev=>document.addEventListener(ev,()=>{aud(true)},{once:true,passive:true}));
+['pointerdown','pointerup','click','keydown','touchend'].forEach(ev=>document.addEventListener(ev,()=>{if(haveA&&bgm.paused)aud(true)},{passive:true}));
+/* if the browser blocked sound at load (for example after a refresh), try again every second until a click allows it */
+setInterval(()=>{if(haveA&&playing&&bgm.paused)aud(true)},1000);
 function frame(ts){if(!last)last=ts;const dt=Math.min(100,ts-last);last=ts;if(playing){t+=dt;if(t>=TOT){t=TOT-1;playing=false;setBtn()}}upd();aud();requestAnimationFrame(frame)}
 $('pp').onclick=()=>{autoOn();if(t>=TOT-1){t=0;cur=-1}playing=!playing;setBtn();aud(true)};
 $('rp').onclick=()=>{autoOn();t=0;cur=-1;playing=true;setBtn();aud(true)};
